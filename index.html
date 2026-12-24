@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데인 이니스 관찰 일지</title>
+<meta name="claude:search" content="캐릭터챗 '방종 放縱'의 주인공 데인 이니스를 소개하는 관찰 일지 홈페이지. 왼쪽(휴대폰에서는 위쪽) 목차에서 주요 특징, 마력, 근무지, 생활, 대화, 교내 평판, 가족사항, 관찰 소견을 누르면 그 기록만 보인다. 모눈 노트 종이에 흑연색 글씨, 빨간 도장과 마스킹테이프를 붙인 기록지 느낌이다. 캐릭터 프로필, 설정집, 캐릭터 사용설명서라고도 부른다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Stylish&family=Hahmlet:wght@900&family=Nanum+Myeongjo:wght@700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#F5F2EB;--ink:#26292B;--sub:#6B6F72;--line:rgba(38,41,43,.26);--aqua:#D3DFDE;--star:#2E5E8C;--red:#B5412C;--kraft:#D8C49F;--hh:0px;--hand:'Stylish',cursive;--en:'Cinzel',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hh) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(rgba(38,41,43,.05) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(38,41,43,.05) 1px,transparent 1px) 0 0/24px 24px,var(--paper) url(img/paper.jpg) repeat;color:var(--ink);font:19px/1.7 'Stylish',cursive;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+svg{display:block}
+h1,h2,h3,h4{font-weight:400;margin:0}
+em{font-style:normal}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.shell{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:#26292B;box-shadow:inset -10px 0 18px -12px rgba(0,0,0,.6);color:var(--paper);padding:24px 18px 20px;display:flex;flex-direction:column;z-index:20;scrollbar-width:thin;scrollbar-color:rgba(245,242,235,.22) transparent}
+.side::before{content:"";position:fixed;left:9px;top:9px;bottom:9px;width:263px;box-sizing:border-box;border:1.6px dashed rgba(245,242,235,.5);border-radius:10px;pointer-events:none}
+.idc{position:relative;display:block;text-decoration:none;color:var(--ink);margin:0 4px 18px;padding:11px 15px 7px;background:#EFE8DA;border-radius:4px;box-shadow:0 7px 16px rgba(0,0,0,.5),inset 0 0 0 1px rgba(38,41,43,.25);transition:transform .2s}
+.idc::before{content:"";position:absolute;inset:4px;border:1px solid rgba(38,41,43,.2);border-radius:2px;pointer-events:none}
+.idc:hover{transform:translateY(-1px)}
+.idh{display:block;font-family:var(--en);font-size:10px;letter-spacing:.26em;color:var(--red);padding-bottom:6px;margin-bottom:2px;border-bottom:1.5px solid var(--ink)}
+.idc dl{margin:0}.idc dl div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:4px 0 2px;border-bottom:1px dotted rgba(38,41,43,.4)}
+.idc dl div:last-child{border-bottom:0}
+.idc dt{font-size:15px;color:var(--sub)}.idc dd{margin:0;font-size:18px;color:var(--ink)}
+.idc dd.en{font-family:var(--en);font-size:12px;letter-spacing:.08em}
+.idc .cls{display:inline-block;border:1.6px solid var(--red);color:var(--red);border-radius:3px;padding:0 8px;font-size:16px;line-height:1.35;transform:rotate(-4deg)}
+.menu{position:relative;display:flex;flex-direction:column;gap:8px;margin-right:-18px}
+.menu::before{content:"";position:absolute;left:34px;top:26px;bottom:26px;width:2px;margin-left:-1px;border-radius:2px;z-index:1;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(170,215,240,.85) 0 4px,transparent 4px 9px);box-shadow:0 0 9px rgba(110,180,235,.5);opacity:.75;animation:mflow 1.8s linear infinite}
+@keyframes mflow{to{background-position:0 9px}}
+.menu a{position:relative;display:grid;grid-template-columns:44px 22px minmax(0,1fr);align-items:center;column-gap:10px;padding:6px 12px;margin-right:34px;min-height:52px;border-radius:10px 0 0 10px;text-decoration:none;color:var(--paper);background:linear-gradient(90deg,rgba(245,242,235,.035),rgba(245,242,235,.065));border:1px solid rgba(245,242,235,.12);border-right:0;box-shadow:inset -12px 0 10px -9px rgba(0,0,0,.5),0 2px 4px rgba(0,0,0,.3);transition:margin-right .25s,background .2s}
+.menu a:hover{margin-right:28px;background:linear-gradient(90deg,rgba(245,242,235,.07),rgba(245,242,235,.11))}
+.menu i{justify-self:center;position:relative;z-index:2;font-style:normal;font-family:var(--en);font-weight:700;font-size:13px;letter-spacing:.04em;line-height:1;padding:4px 5px 3px;color:#8CC2E8;border:1.7px solid currentColor;border-radius:3px;background:#25282A;transform:rotate(-6deg);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 2.6'/%3E%3C/filter%3E%3Crect width='60' height='60' filter='url%28%23n%29'/%3E%3C/svg%3E") 0 0/60px 60px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 2.6'/%3E%3C/filter%3E%3Crect width='60' height='60' filter='url%28%23n%29'/%3E%3C/svg%3E") 0 0/60px 60px}
+.menu .ic{width:22px;height:22px;color:#D6D0C4;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.menu b{display:block;font-weight:900;font-family:'Hahmlet',serif;font-size:21px;letter-spacing:-.01em;line-height:1.15}
+.menu em{display:block;font-family:var(--en);font-size:10px;letter-spacing:.2em;color:#BDB6A8;margin-top:4px}
+.menu a[aria-current=page]{margin-right:24px;background:linear-gradient(90deg,var(--paper) calc(100% - 52px),#FFFFFF calc(100% - 24px),rgba(255,255,255,.62) calc(100% - 16px),rgba(255,255,255,.3) calc(100% - 9px),rgba(255,255,255,.1) calc(100% - 3px),rgba(255,255,255,0)) border-box;color:var(--ink);border-color:transparent;box-shadow:none}
+.menu a[aria-current=page]::before{content:"";position:absolute;left:34px;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;z-index:1;pointer-events:none;background:radial-gradient(circle,rgba(100,180,235,.55),rgba(100,180,235,.18) 45%,rgba(100,180,235,0) 70%);animation:mglow 2.6s ease-in-out infinite}
+@keyframes mglow{0%,100%{opacity:.65;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
+.menu a[aria-current=page]::after{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;border-left:5px solid #2E5E8C;border-radius:9px 0 0 9px;pointer-events:none}
+.menu a[aria-current=page] i{color:#2E5E8C;background:var(--paper)}
+.menu a[aria-current=page] b{color:#22415F}
+.menu a[aria-current=page] b,.menu a[aria-current=page] em{text-shadow:0 0 7px rgba(70,160,235,.8),0 0 18px rgba(70,160,235,.5);animation:tin .9s ease-out,tglow 2.6s ease-in-out .9s infinite}
+.menu a[aria-current=page] .ic{color:#22415F;filter:drop-shadow(0 0 5px rgba(70,160,235,.75));animation:iin .9s ease-out}
+@keyframes tin{0%{text-shadow:0 0 0 rgba(70,160,235,0),0 0 0 rgba(70,160,235,0)}45%{text-shadow:0 0 12px rgba(70,160,235,1),0 0 30px rgba(70,160,235,.75)}100%{text-shadow:0 0 7px rgba(70,160,235,.8),0 0 18px rgba(70,160,235,.5)}}
+@keyframes tglow{0%,100%{text-shadow:0 0 7px rgba(70,160,235,.8),0 0 18px rgba(70,160,235,.5)}50%{text-shadow:0 0 10px rgba(70,160,235,1),0 0 26px rgba(70,160,235,.7)}}
+@keyframes iin{0%{filter:drop-shadow(0 0 0 rgba(70,160,235,0))}45%{filter:drop-shadow(0 0 9px rgba(70,160,235,1))}100%{filter:drop-shadow(0 0 5px rgba(70,160,235,.75))}}
+.menu a[aria-current=page] em{color:var(--sub)}
+.menu a:focus-visible,.pager a:focus-visible,.bro:focus-visible,.idc:focus-visible{outline:3px solid #9FD0D8;outline-offset:2px}
+.crest{display:block;flex:none;width:128px;height:160px;margin:auto;padding:24px 0;box-sizing:content-box;opacity:.9}.crest .hl{color:rgba(255,255,255,.09)}.crest .sh{color:rgba(0,0,0,.42)}
+.side-foot{margin-top:0;padding:14px 12px 0;font-family:var(--en);font-size:11px;letter-spacing:.2em;color:#BDB6A8}
+.content{padding:30px 44px 40px;max-width:960px;width:100%}
+@media(max-width:900px){
+ .shell{display:block}
+ .side{height:auto;overflow:visible;padding:11px 12px 12px;box-shadow:0 2px 8px rgba(0,0,0,.3);background:#26292B}
+ .brand,.side-foot,.crest{display:none}
+ .side::before{position:absolute;left:4px;top:4px;right:4px;bottom:4px;width:auto;border-radius:8px}
+ .menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0}
+ .menu::before,.menu a[aria-current=page]::before,.menu .ic{display:none}
+ .menu a,.menu a:hover{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:6px 4px;margin:0;min-height:52px;text-align:center;border:1px solid rgba(245,242,235,.22);border-radius:8px;box-shadow:none}
+ .menu a[aria-current=page]::after{border-left-width:4px;border-radius:7px 0 0 7px}
+ .menu a[aria-current=page]{margin:0;background:var(--paper);border-color:transparent;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+ .menu i{font-size:10px;padding:2px 3px 1px;border-width:1.3px}
+ .menu b{font-size:15px}
+ .menu em{display:none}
+ .content{padding:22px 16px 30px}
+}
+</style>
+<div class="shell">
+<aside class="side" id="side">
+ <a class="brand idc" id="sid" href="#top" data-p="cover"><span class="idh">OBSERVATION LOG</span><dl><div><dt>관찰 대상</dt><dd>데인 이니스</dd></div><div><dt>분류 번호</dt><dd class="en">ELY-PR-0026</dd></div></dl></a>
+ <nav class="menu" aria-label="관찰 일지 목차">
+  <a href="#features" data-p="features"><i>01</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span><b>주요 특징</b><em>KEY FEATURES</em></span></a>
+  <a href="#mana" data-p="mana"><i>02</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l5.5 6.5L12 21.5 6.5 9z"/><path d="M6.5 9h11M9.5 9L12 21.5 14.5 9M9.5 9L12 2.5 14.5 9"/></svg><span><b>마력</b><em>MANA</em></span></a>
+  <a href="#work" data-p="work"><i>03</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L7.5 9h9z"/><path d="M8.5 9v12.5h7V9M5.5 21.5h13"/><path d="M11 21.5v-3a1 1 0 0 1 2 0v3M12 12v2"/></svg><span><b>근무지</b><em>WORKPLACE</em></span></a>
+  <a href="#life" data-p="life"><i>04</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.8h2M14 13.8h2M8 17.2h2"/></svg><span><b>생활</b><em>DAILY LIFE</em></span></a>
+  <a href="#talk" data-p="talk"><i>05</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H11l-4.5 3.5V16a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2z"/><path d="M8.6 10.3h.01M12 10.3h.01M15.4 10.3h.01" stroke-width="2.4"/></svg><span><b>대화 스타일</b><em>SPEECH STYLE</em></span></a>
+  <a href="#rep" data-p="rep"><i>06</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><span><b>교내 평판</b><em>REPUTATION</em></span></a>
+  <a href="#family" data-p="family"><i>07</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.5v5.5c0 4.6-3 8-7 10-4-2-7-5.4-7-10V5.5z"/><path d="M8.5 14l3.5-3.5 3.5 3.5"/></svg><span><b>가족사항</b><em>FAMILY</em></span></a>
+  <a href="#report" data-p="report"><i>08</i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5l-5-8.5 2.5-9h5l2.5 9z"/><path d="M12 21.5v-7.3"/><circle cx="12" cy="12.6" r="1.4"/><path d="M9.6 4h4.8"/></svg><span><b>관찰 소견</b><em>FINDINGS</em></span></a>
+ </nav>
+ <svg class="crest" viewBox="0 0 200 250" aria-hidden="true"><defs><g id="crest" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M60 64V50l8-10 6 10 12-20 8 18 6-24 6 24 8-18 12 20 6-10 8 10v14z"/><path d="M58 66h84" stroke-width="5"/><g fill="currentColor" stroke="none"><circle cx="68" cy="36" r="3.5"/><circle cx="86" cy="26" r="3.5"/><circle cx="100" cy="19" r="4"/><circle cx="114" cy="26" r="3.5"/><circle cx="132" cy="36" r="3.5"/></g><path d="M52 78h96v60c0 44-25 72-48 86-23-14-48-42-48-86z"/><path d="M61 87h78v51c0 37-20 61-39 73-19-12-39-36-39-73z" stroke-width="1.5"/><path d="M66 172l34-36 34 36" stroke-width="9"/><g fill="currentColor" stroke="none"><path d="M100 96l4.5 11 11 4.5-11 4.5-4.5 11-4.5-11-11-4.5 11-4.5z"/><path d="M100 180l7 10-7 10-7-10z"/></g><path d="M42 104c-16 34-12 78 24 116M158 104c16 34 12 78-24 116" stroke-width="2"/><g fill="currentColor" stroke="none"><ellipse cx="36" cy="132" rx="3" ry="8" transform="rotate(-25 36 132)"/><ellipse cx="36" cy="160" rx="3" ry="8" transform="rotate(-40 36 160)"/><ellipse cx="44" cy="188" rx="3" ry="8" transform="rotate(-55 44 188)"/><ellipse cx="164" cy="132" rx="3" ry="8" transform="rotate(25 164 132)"/><ellipse cx="164" cy="160" rx="3" ry="8" transform="rotate(40 164 160)"/><ellipse cx="156" cy="188" rx="3" ry="8" transform="rotate(55 156 188)"/></g></g></defs><use href="#crest" class="hl" transform="translate(0 1.6)"/><use href="#crest" class="sh"/></svg>
+ <div class="side-foot">ELYSIS ACADEMY OF MAGIC</div>
+</aside>
+<div class="content">
+<style>
+.banner{position:relative;margin-top:14px;background:#FBF9F4;border:1.5px solid var(--ink);padding:30px 36px 24px;box-shadow:0 10px 26px rgba(38,41,43,.12)}
+.banner::before{content:"";position:absolute;inset:6px;border:1px solid rgba(38,41,43,.3);pointer-events:none}
+.banner .clip{position:absolute;left:-6px;top:-35px;width:61px;height:87px;filter:drop-shadow(1px 2px 1.5px rgba(0,0,0,.32));pointer-events:none;z-index:2}
+.bn-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;font-family:var(--en);font-size:12px;letter-spacing:.26em;color:var(--sub)}
+.bn-top .no{color:var(--red);letter-spacing:.12em;font-weight:400;margin-left:18px;white-space:nowrap}.bn-top .sc{margin-left:auto;font-family:'Stylish',cursive;font-size:15px;letter-spacing:0;color:var(--sub)}.bn-top .sc b{font-weight:400;font-size:19px;color:var(--ink);margin-left:4px}
+.banner h1{font-family:'Hahmlet',serif;font-weight:900;font-size:52px;letter-spacing:-.01em;line-height:1.12;margin:14px 0 4px}
+.banner h1 a{text-decoration:none}
+.banner .en{font-family:var(--en);font-size:16px;letter-spacing:.04em;color:var(--sub)}
+.banner .stamp{position:absolute;right:42px;top:66px;transform:rotate(-8deg);border:2.5px solid var(--red);color:var(--red);border-radius:6px;padding:4px 14px;font-size:20px;letter-spacing:.1em;opacity:.85}
+.bn-f{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,.9fr) minmax(0,1.3fr);gap:12px 26px;margin:22px 0 0}
+.bn-f div{display:flex;align-items:baseline;gap:10px;border-bottom:1.5px dotted var(--ink);padding-bottom:4px}
+.bn-f dt{flex:none;font-size:15px;color:var(--sub)}
+.bn-f dd{margin:0;font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:760px){.bn-f{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(max-width:600px){.banner{padding:24px 18px 18px}.banner .clip{left:-6px;top:-23px;width:40px;height:57px}.banner h1{font-size:30px}.banner .en{font-size:13px}.bn-top{font-size:10px;letter-spacing:.18em}.banner .stamp{right:16px;top:auto;bottom:118px;font-size:16px;padding:2px 10px}}
+</style>
+<header class="banner" id="top">
+ <svg class="clip" viewBox="0 0 70 100" aria-hidden="true"><defs><linearGradient id="clipm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E959B"/><stop offset=".45" stop-color="#E3E6E8"/><stop offset="1" stop-color="#6F767C"/></linearGradient><clipPath id="clipa"><rect x="0" y="0" width="70" height="40"/></clipPath><clipPath id="clipb"><rect x="0" y="40" width="70" height="60"/></clipPath></defs><g clip-path="url(#clipa)"><g transform="translate(35 40) rotate(-25) translate(-19 -38)" fill="none" stroke-linecap="round"><path stroke="url(#clipm)" stroke-width="3.1" d="M27 60V24a8 8 0 0 0-16 0v52a11 11 0 0 0 22 0V14a14 14 0 0 0-28 0v54"/><path stroke="#fff" stroke-opacity=".55" stroke-width=".9" d="M5 38V14a14 14 0 0 1 14-14"/></g></g><g clip-path="url(#clipb)"><g transform="translate(35 40) rotate(-25) translate(-19 -38)" fill="none" stroke-linecap="round"><path stroke="url(#clipm)" stroke-width="3.1" d="M11 18v58a11 11 0 0 0 22 0V18"/><path stroke="#fff" stroke-opacity=".55" stroke-width=".9" d="M11.7 22v52"/></g></g></svg>
+ <div class="bn-top"><span>ELYSIS ACADEMY OF MAGIC<b class="no">No. ELY-PR-0026</b></span><span class="sc">스토리챗 <b>방종 放縱</b></span></div>
+ <h1><a href="#top">데인 이니스 관찰 일지</a></h1>
+ <div class="en">The Observation Log of Dane Innes</div>
+ <span class="stamp">관찰 중</span>
+ <dl class="bn-f"><div><dt>관찰 대상</dt><dd>데인 이니스</dd></div><div><dt>국적</dt><dd>아르테아 제국</dd></div><div><dt>소속</dt><dd>엘리시스 마법 아카데미</dd></div></dl>
+</header>
+
+<style>
+#panels{padding-top:8px}
+.panel[hidden]{display:none}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 24px}
+.sec .no{flex:none;background:transparent;color:var(--red);border:2px solid var(--red);font-family:var(--en);font-weight:700;font-size:22px;letter-spacing:.06em;padding:2px 12px;border-radius:5px;line-height:1.4}
+.sec h2{font-family:var(--hand);font-size:37px;line-height:1;white-space:nowrap}
+.sec em{font-family:var(--en);font-size:15px;letter-spacing:.24em;color:var(--sub);white-space:nowrap}
+.sec::after{content:"";flex:1;border-top:1.5px dashed var(--sub);opacity:.7}
+.box{border:1.3px solid var(--line);background:rgba(255,255,255,.28)}
+.kicker{display:flex;align-items:baseline;gap:10px;font-family:var(--hand);font-size:24px;line-height:1.1}
+.kicker em{font-family:var(--en);font-size:13px;letter-spacing:.22em;color:var(--sub)}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+.pager a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:4px 18px;border:1.3px solid var(--ink);border-radius:999px;text-decoration:none;font-size:18px}
+.pager a:hover{background:rgba(38,41,43,.07)}
+.pager a.nx{margin-left:auto;background:var(--ink);color:var(--paper)}
+.pager i{font-style:normal;font-family:var(--en);font-size:12px;opacity:.75}
+@media(max-width:600px){.sec{gap:10px;margin:26px 0 20px}.sec h2{font-size:32px}.sec em{font-size:12px;letter-spacing:.16em}.sec .no{font-size:18px;padding:3px 10px}.pager a{font-size:17px;padding:4px 14px}}
+</style>
+<main id="panels">
+<section class="panel" id="p-cover">
+<style>
+.plate{display:grid;grid-template-columns:auto minmax(0,1fr);border:1.3px solid var(--ink);margin:26px 0 22px;width:100%;max-width:460px;background:rgba(255,255,255,.28)}
+.plate span{padding:7px 16px;border-bottom:1px solid var(--line);font-size:18px}
+.plate span:nth-child(odd){background:var(--ink);color:var(--paper);font-size:16px;border-bottom-color:rgba(245,242,235,.25)}
+.plate span:nth-last-child(-n+2){border-bottom:0}
+.plate .e{font-family:var(--en);letter-spacing:.05em;font-size:17px}
+.panel#p-cover .warn{margin-top:28px}
+</style>
+<style>
+.warn{padding:22px 26px}
+.warn .kicker{padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.warn .kicker svg{width:30px;height:30px;align-self:center}
+.warn .wnote:last-child{margin-bottom:0}
+@media(max-width:600px){.warn{padding:18px 16px}}
+</style>
+<div class="box warn">
+ <div class="kicker"><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 L21.6 20 H2.4 Z"></path><path d="M12 9.5 V14"></path><circle cx="12" cy="16.9" r=".9" fill="#26292B" stroke="none"></circle></svg>주의사항<em>PRECAUTIONS</em></div>
+ <div class="wnote" role="note"><span class="wn-ic" aria-hidden="true">!</span><p><b>금지</b> <strong>서열 · 작위 · 가문 내 입지</strong> 언급은 삼갈 것.</p></div>
+ <div class="wnote" role="note"><span class="wn-ic" aria-hidden="true">!</span><p><b>주의</b> <strong>마력 고갈</strong> 시 체력 저하.</p></div>
+</div>
+<nav class="pager" aria-label="기록 열람"><a class="nx" href="#features"><i>01</i> 주요 특징 →</a></nav>
+</section>
+<section class="panel" id="p-features" hidden>
+<style>
+.profile{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+.idp{margin:0;position:relative}
+.idp .ph{border:1.4px solid var(--ink);padding:7px;background:rgba(255,255,255,.35)}
+.idp img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 8%}
+.idp .seal{position:absolute;right:-22px;bottom:18px;width:96px;height:96px;filter:drop-shadow(0 3px 4px rgba(30,20,50,.35))}
+.idp figcaption{text-align:center;font-family:var(--en);font-size:14px;letter-spacing:.2em;color:var(--sub);margin-top:10px}
+.dn{font-family:var(--en);font-weight:700;font-size:clamp(40px,6vw,62px);line-height:1;letter-spacing:.02em}
+.dn-ko{font-size:20px;color:var(--sub);margin:8px 0 26px}
+.kw .kicker{padding-bottom:6px;border-bottom:1.2px dotted var(--sub);margin-bottom:8px}
+.checks{list-style:none;margin:0;padding:0}
+.checks li{display:flex;align-items:center;gap:12px;font-family:var(--hand);font-size:25px;line-height:1.5}
+.checks svg{width:28px;height:28px;flex:none}
+.pd{margin-top:40px}
+.pd .kicker{padding-bottom:8px;margin-bottom:12px;border-bottom:1.2px dotted var(--sub)}
+table.t{width:100%;border-collapse:separate;border-spacing:0;border:1.3px solid var(--ink);border-radius:6px;background:rgba(255,255,255,.28)}.t tr:first-child>:first-child{border-top-left-radius:5px}.t tr:first-child>:last-child{border-top-right-radius:5px}.t tr:last-child>:first-child{border-bottom-left-radius:5px}.t tr:last-child>:last-child{border-bottom-right-radius:5px}
+.t th{width:24%;background:var(--ink);color:var(--paper);font-weight:400;font-size:20px;padding:14px 10px;border-bottom:1px solid rgba(245,242,235,.25)}
+.t td{padding:14px 18px;font-size:20px;border-bottom:1px solid var(--line)}
+.t tr:last-child th,.t tr:last-child td{border-bottom:0}
+@media(max-width:760px){.profile{grid-template-columns:minmax(0,1fr);gap:26px}.idp{max-width:420px;margin:0 auto;width:100%}.idp .seal{right:-8px;width:80px;height:80px}.checks li{font-size:22px}.t th{width:30%;font-size:18px;padding:12px 6px}.t td{font-size:18px;padding:12px 12px}}
+</style>
+<div class="sec"><span class="no">01</span><h2>주요 특징</h2><em>KEY FEATURES</em></div>
+<div class="profile">
+ <figure class="idp"><div class="ph"><img src="img/dane2.jpg" alt="데인 이니스 증명사진"></div><span class="seal"><svg viewBox="-5 -5 130 130" aria-hidden="true"><defs><radialGradient id="wxac" cx="38%" cy="32%" r="78%"><stop offset="0" stop-color="#A8412F"></stop><stop offset=".55" stop-color="#8E2F23"></stop><stop offset="1" stop-color="#6B2219"></stop></radialGradient><path id="rpac" d="M60 60 m-33.5 0 a33.5 33.5 0 1 1 67 0 a33.5 33.5 0 1 1 -67 0"></path><linearGradient id="shac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"></stop><stop offset=".5" stop-color="#fff" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".18"></stop></linearGradient><radialGradient id="dkac" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#8E2F23"></stop><stop offset="1" stop-color="#6B2219"></stop></radialGradient></defs><path d="M117.49 56.85 Q119.10 60.00 118.68 63.28 Q118.25 66.56 116.57 69.55 Q114.89 72.53 113.09 75.24 Q111.29 77.95 109.63 80.52 Q107.96 83.10 106.04 85.41 Q104.13 87.73 101.96 89.73 Q99.79 91.73 97.89 93.86 Q95.98 95.98 94.46 98.65 Q92.95 101.32 91.21 104.11 Q89.47 106.90 86.93 108.77 Q84.38 110.63 81.24 111.17 Q78.09 111.71 74.97 111.81 Q71.85 111.91 68.93 112.66 Q66.02 113.41 63.01 114.64 Q60.00 115.86 56.81 116.28 Q53.61 116.69 50.61 115.50 Q47.60 114.32 45.05 112.16 Q42.50 110.00 40.17 108.02 Q37.83 106.04 35.37 104.58 Q32.91 103.11 30.41 101.68 Q27.90 100.25 25.54 98.53 Q23.19 96.81 20.72 95.06 Q18.25 93.30 15.32 91.60 Q12.40 89.91 9.51 87.81 Q6.63 85.70 5.12 82.72 Q3.61 79.73 4.24 76.16 Q4.86 72.58 6.71 69.19 Q8.55 65.80 9.83 62.90 Q11.10 60.00 11.02 57.24 Q10.93 54.47 10.26 51.48 Q9.59 48.49 9.47 45.39 Q9.35 42.28 10.01 39.26 Q10.66 36.24 11.67 33.25 Q12.68 30.27 14.02 27.33 Q15.35 24.40 17.48 22.00 Q19.61 19.61 22.61 18.25 Q25.61 16.88 28.81 16.17 Q32.01 15.46 34.77 14.39 Q37.52 13.32 39.97 11.55 Q42.42 9.77 45.12 8.19 Q47.82 6.61 50.87 6.35 Q53.93 6.09 56.96 6.98 Q60.00 7.86 62.85 8.62 Q65.70 9.37 68.67 9.20 Q71.63 9.03 74.90 8.54 Q78.17 8.06 81.43 8.40 Q84.69 8.74 87.53 10.20 Q90.37 11.67 92.80 13.74 Q95.24 15.81 97.40 18.13 Q99.55 20.45 101.12 23.20 Q102.69 25.96 103.26 29.21 Q103.84 32.45 103.89 35.65 Q103.93 38.84 104.74 41.45 Q105.55 44.06 107.86 46.31 Q110.16 48.55 113.01 51.13 Q115.87 53.71 117.49 56.85Z" fill="#000" fill-opacity=".22" transform="translate(1.6 2.6)"></path><path d="M117.49 56.85 Q119.10 60.00 118.68 63.28 Q118.25 66.56 116.57 69.55 Q114.89 72.53 113.09 75.24 Q111.29 77.95 109.63 80.52 Q107.96 83.10 106.04 85.41 Q104.13 87.73 101.96 89.73 Q99.79 91.73 97.89 93.86 Q95.98 95.98 94.46 98.65 Q92.95 101.32 91.21 104.11 Q89.47 106.90 86.93 108.77 Q84.38 110.63 81.24 111.17 Q78.09 111.71 74.97 111.81 Q71.85 111.91 68.93 112.66 Q66.02 113.41 63.01 114.64 Q60.00 115.86 56.81 116.28 Q53.61 116.69 50.61 115.50 Q47.60 114.32 45.05 112.16 Q42.50 110.00 40.17 108.02 Q37.83 106.04 35.37 104.58 Q32.91 103.11 30.41 101.68 Q27.90 100.25 25.54 98.53 Q23.19 96.81 20.72 95.06 Q18.25 93.30 15.32 91.60 Q12.40 89.91 9.51 87.81 Q6.63 85.70 5.12 82.72 Q3.61 79.73 4.24 76.16 Q4.86 72.58 6.71 69.19 Q8.55 65.80 9.83 62.90 Q11.10 60.00 11.02 57.24 Q10.93 54.47 10.26 51.48 Q9.59 48.49 9.47 45.39 Q9.35 42.28 10.01 39.26 Q10.66 36.24 11.67 33.25 Q12.68 30.27 14.02 27.33 Q15.35 24.40 17.48 22.00 Q19.61 19.61 22.61 18.25 Q25.61 16.88 28.81 16.17 Q32.01 15.46 34.77 14.39 Q37.52 13.32 39.97 11.55 Q42.42 9.77 45.12 8.19 Q47.82 6.61 50.87 6.35 Q53.93 6.09 56.96 6.98 Q60.00 7.86 62.85 8.62 Q65.70 9.37 68.67 9.20 Q71.63 9.03 74.90 8.54 Q78.17 8.06 81.43 8.40 Q84.69 8.74 87.53 10.20 Q90.37 11.67 92.80 13.74 Q95.24 15.81 97.40 18.13 Q99.55 20.45 101.12 23.20 Q102.69 25.96 103.26 29.21 Q103.84 32.45 103.89 35.65 Q103.93 38.84 104.74 41.45 Q105.55 44.06 107.86 46.31 Q110.16 48.55 113.01 51.13 Q115.87 53.71 117.49 56.85Z" fill="url(#wxac)" stroke="#4A160F" stroke-width=".9"></path><path d="M117.49 56.85 Q119.10 60.00 118.68 63.28 Q118.25 66.56 116.57 69.55 Q114.89 72.53 113.09 75.24 Q111.29 77.95 109.63 80.52 Q107.96 83.10 106.04 85.41 Q104.13 87.73 101.96 89.73 Q99.79 91.73 97.89 93.86 Q95.98 95.98 94.46 98.65 Q92.95 101.32 91.21 104.11 Q89.47 106.90 86.93 108.77 Q84.38 110.63 81.24 111.17 Q78.09 111.71 74.97 111.81 Q71.85 111.91 68.93 112.66 Q66.02 113.41 63.01 114.64 Q60.00 115.86 56.81 116.28 Q53.61 116.69 50.61 115.50 Q47.60 114.32 45.05 112.16 Q42.50 110.00 40.17 108.02 Q37.83 106.04 35.37 104.58 Q32.91 103.11 30.41 101.68 Q27.90 100.25 25.54 98.53 Q23.19 96.81 20.72 95.06 Q18.25 93.30 15.32 91.60 Q12.40 89.91 9.51 87.81 Q6.63 85.70 5.12 82.72 Q3.61 79.73 4.24 76.16 Q4.86 72.58 6.71 69.19 Q8.55 65.80 9.83 62.90 Q11.10 60.00 11.02 57.24 Q10.93 54.47 10.26 51.48 Q9.59 48.49 9.47 45.39 Q9.35 42.28 10.01 39.26 Q10.66 36.24 11.67 33.25 Q12.68 30.27 14.02 27.33 Q15.35 24.40 17.48 22.00 Q19.61 19.61 22.61 18.25 Q25.61 16.88 28.81 16.17 Q32.01 15.46 34.77 14.39 Q37.52 13.32 39.97 11.55 Q42.42 9.77 45.12 8.19 Q47.82 6.61 50.87 6.35 Q53.93 6.09 56.96 6.98 Q60.00 7.86 62.85 8.62 Q65.70 9.37 68.67 9.20 Q71.63 9.03 74.90 8.54 Q78.17 8.06 81.43 8.40 Q84.69 8.74 87.53 10.20 Q90.37 11.67 92.80 13.74 Q95.24 15.81 97.40 18.13 Q99.55 20.45 101.12 23.20 Q102.69 25.96 103.26 29.21 Q103.84 32.45 103.89 35.65 Q103.93 38.84 104.74 41.45 Q105.55 44.06 107.86 46.31 Q110.16 48.55 113.01 51.13 Q115.87 53.71 117.49 56.85Z" fill="url(#shac)"></path><circle cx="60" cy="60" r="41.5" fill="url(#dkac)" fill-opacity=".55"></circle><circle cx="60" cy="60" r="42.3" fill="none" stroke="#2A0B07" stroke-opacity=".45" stroke-width="1.2" transform="translate(-.5 -.6)"></circle><circle cx="60" cy="60" r="42.3" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.2" transform="translate(.6 .8)"></circle><g transform="translate(0.7 0.9)" fill="#2A0B07" stroke="#2A0B07" opacity=".7"><circle cx="60" cy="60" r="41" fill="none" stroke-width="1.3"></circle><circle cx="60" cy="60" r="25.5" fill="none" stroke-width=".9"></circle><text font-family="Cinzel, serif" font-size="8.6" font-weight="700" stroke="none"><textPath href="#rpac" startOffset="0" textLength="198" lengthAdjust="spacing">ELYSIS · ACADEMY · OF · MAGIC · </textPath></text></g><g fill="#F3E3DA" stroke="#F3E3DA" opacity=".9"><circle cx="60" cy="60" r="41" fill="none" stroke-width="1.3"></circle><circle cx="60" cy="60" r="25.5" fill="none" stroke-width=".9"></circle><text font-family="Cinzel, serif" font-size="8.6" font-weight="700" stroke="none"><textPath href="#rpac" startOffset="0" textLength="198" lengthAdjust="spacing">ELYSIS · ACADEMY · OF · MAGIC · </textPath></text></g><g transform="translate(0.7 0.9)" fill="#2A0B07" stroke="#2A0B07" opacity=".7"><path d="M55 45 A15.5 15.5 0 1 0 55 75 A11.5 14.5 0 1 1 55 45Z" stroke="none"></path><path d="M67 47.5 Q67 55 74.5 55 Q67 55 67 62.5 Q67 55 59.5 55 Q67 55 67 47.5Z" stroke="none"></path><path d="M70.5 64.3 Q70.5 67.5 73.7 67.5 Q70.5 67.5 70.5 70.7 Q70.5 67.5 67.3 67.5 Q70.5 67.5 70.5 64.3Z" stroke="none"></path></g><g fill="#F3E3DA" stroke="#F3E3DA" opacity=".9"><path d="M55 45 A15.5 15.5 0 1 0 55 75 A11.5 14.5 0 1 1 55 45Z" stroke="none"></path><path d="M67 47.5 Q67 55 74.5 55 Q67 55 67 62.5 Q67 55 59.5 55 Q67 55 67 47.5Z" stroke="none"></path><path d="M70.5 64.3 Q70.5 67.5 73.7 67.5 Q70.5 67.5 70.5 70.7 Q70.5 67.5 67.3 67.5 Q70.5 67.5 70.5 64.3Z" stroke="none"></path></g></svg></span><figcaption>PROFESSOR AT ELYSIS</figcaption></figure>
+ <div>
+  <h3 class="dn">DANE INNES</h3>
+  <p class="dn-ko">데인 이니스 · 26세 · 엘리시스 마법 아카데미 교수</p>
+  <div class="kw">
+   <div class="kicker">키워드<em>KEYWORDS</em></div>
+   <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>무책임</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>예민</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>박탈감</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>막내</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>미워할 명분이 없는 선한 형들</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>뒤틀린 자존심</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect><path d="M7.6 12.2 L10.8 15.4 L16.6 8.6" stroke-width="2"></path></svg>역대 최연소 교수</li></ul>
+  </div>
+ </div>
+</div>
+<div class="pd">
+ <div class="kicker">인적 사항<em>PERSONAL DATA</em></div>
+ <table class="t"><tbody>
+  <tr><th>성명</th><td>데인 이니스 (DANE INNES)</td></tr>
+  <tr><th>나이</th><td>26세</td></tr>
+  <tr><th>직위</th><td>교수 · 임용 1년차</td></tr>
+  <tr><th>성향</th><td>무책임 · 무성의 · 쾌락 우선</td></tr>
+  <tr><th>성격</th><td>ENTP · 4w3</td></tr>
+  <tr><th>신장</th><td>182cm</td></tr>
+  <tr><th>체형</th><td>슬렌더 · 잔근육</td></tr>
+  <tr><th>신분</th><td>이니스 후작가 막내, 작위 없음</td></tr>
+  <tr><th>근무지</th><td>엘리시스 마법 아카데미</td></tr>
+ </tbody></table>
+</div>
+
+
+<nav class="pager" aria-label="이전·다음 항목"><a href="#top">← 처음으로</a><a class="nx" href="#mana"><i>02</i> 마력 →</a></nav>
+</section>
+<section class="panel" id="p-mana" hidden>
+<style>
+.mana-note{display:grid;grid-template-columns:250px minmax(0,1fr);gap:30px;align-items:center;padding:24px 28px}
+.mana-note img{width:100%;height:100%;min-height:0;aspect-ratio:410/487;align-self:stretch;object-fit:cover;object-position:40% 40%;box-sizing:border-box;border:1.4px solid var(--ink);padding:7px;background:rgba(255,255,255,.35)}
+.mana-note .lb{display:inline-block;font-family:var(--en);font-size:16px;letter-spacing:.24em;border:1.3px solid var(--ink);padding:2px 14px;margin-bottom:18px}
+.mana-note p{margin:0;font-family:var(--hand);font-size:32px;line-height:1.35}
+.mana-note mark{background:none;color:var(--star)}.mana-note .info p{font-size:19px;line-height:1.7}
+@media(max-width:760px){.mana-note{grid-template-columns:140px minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:16px;gap:0 14px;align-items:start}.mana-note>div{display:contents}.mana-note img{grid-column:1;grid-row:1/3}.mana-note .lb{grid-column:2;grid-row:1;justify-self:start}.mana-note p{grid-column:2;grid-row:2;align-self:center}.mana-note>div>.info{grid-column:1/-1;grid-row:3}.mana-note .lb{font-size:13px;padding:1px 10px;margin-bottom:10px}.mana-note p{font-size:25px}.mana-note .info p{font-size:18px}.obs{margin-top:12px;padding:11px 14px 12px 15px}.obs p{font-size:17.5px}.info>.ib{gap:12px}.info .ib .ith{flex:0 0 108px;padding:2px}.info .ib .ith img{aspect-ratio:4/3;object-position:45% 50%}.mana-note .info{margin-top:16px}}
+.duty{margin-bottom:20px;padding:26px 28px 28px}
+.sh{display:flex;align-items:center;gap:18px;padding-bottom:16px;border-bottom:3px double rgba(38,41,43,.6)}
+.cal{flex:none;width:74px;border:1.6px solid var(--ink);border-radius:6px;overflow:hidden;background:#FBF8F3;text-align:center;box-shadow:0 4px 0 -1px #E4DCCB,0 4px 0 0 rgba(38,41,43,.35)}
+.cal i{display:block;font-style:normal;background:#B5412C;color:#FBF8F3;font-family:var(--en);font-size:11px;letter-spacing:.2em;padding:3px 0 2px}
+.cal b{display:block;font-weight:400;font-size:34px;line-height:1.15;padding-top:4px}
+.cal small{display:block;font-family:var(--en);font-size:10px;letter-spacing:.2em;color:var(--sub);padding-bottom:5px}
+.sh h4{font-family:var(--hand);font-size:38px;line-height:1.05;margin:0}
+.sh .st{display:block;margin-top:6px;font-family:var(--en);font-size:12px;letter-spacing:.24em;color:var(--sub)}
+.sh .fixd{margin-left:auto;align-self:flex-start;background:transparent;border:2px solid #B5412C;color:#B5412C;border-radius:5px;padding:2px 12px;font-size:16px;transform:rotate(-4deg);opacity:.9}
+.info{margin:20px 0 0;padding:14px 20px 16px 22px;background:#E6EEF4;border:1px solid rgba(46,94,140,.35);border-left:5px solid #2E5E8C;border-radius:8px;box-shadow:0 6px 16px rgba(46,94,140,.14)}
+.info .ih{display:flex;align-items:center;gap:8px;padding-bottom:7px;margin-bottom:8px;border-bottom:1px dashed rgba(46,94,140,.4)}
+.info .ii{width:24px;height:24px;border-radius:50%;background:#2E5E8C;color:#FBF8F3;display:grid;place-items:center;font:700 12px Georgia,serif;font-style:italic}
+.info b{font-weight:400;font-size:23px;color:#2E5E8C;text-shadow:.45px 0 0 currentColor,0 0 .35px currentColor}
+.info small{margin-left:auto;font-family:var(--en);font-size:10px;letter-spacing:.22em;color:#2E5E8C}
+.info p{margin:0;font-size:19px;line-height:1.7}.obs{position:relative;margin:14px 0 0;padding:12px 18px 13px 20px;border:1.3px dashed rgba(181,65,44,.6);border-radius:6px;background:rgba(181,65,44,.05)}.obs .ol{display:flex;align-items:center;gap:8px;font-family:var(--en);font-size:11.5px;letter-spacing:.22em;color:#B5412C;margin-bottom:5px}.obs .ol i{width:14px;height:2px;background:#B5412C;border-radius:1px}.obs .nw{white-space:nowrap}.obs p{margin:0;font-size:19px;line-height:1.6;color:#B5412C;word-break:keep-all}.info .ib{display:flex;align-items:center;gap:18px}.info .ib p{flex:1;min-width:0}.info .ith{flex:0 0 190px;padding:3px;border:1px solid rgba(46,94,140,.4);border-radius:6px;background:#fff;box-shadow:0 2px 8px rgba(46,94,140,.18);transform:rotate(1.2deg);display:block}.info .ith img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:3px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:22px;border:1.4px solid var(--ink);border-radius:6px;overflow:hidden;background:#FBF8F3}
+.week span{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 2px 12px;font-size:20px;border-left:1px dashed rgba(38,41,43,.3)}
+.week span:first-child{border-left:0}
+.week small{font-family:var(--en);font-size:10px;letter-spacing:.18em;color:var(--sub)}
+.week .on{background:var(--ink);color:#FBF8F3}
+.week .on small{color:#D6D0C4}.week .on em i{font-style:normal}
+.week em{font-style:normal;margin-top:4px;font-size:13px;line-height:1.5;padding:0 9px;border-radius:999px;white-space:nowrap;border:1.2px solid}.week em.c{background:#DCE7F0;border-color:#2E5E8C;color:#1F4466}.week em.p{background:#E7E1CC;border-color:#7A6A3A;color:#4E4322}.week em.m{background:#B5412C;border-color:#B5412C;color:#FBF8F3}.week em i{font-style:normal}
+.sb{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start;margin-top:26px}
+.stbl{width:100%;border-collapse:separate;border-spacing:0;border:1.4px solid var(--ink);border-radius:6px;background:#FBF8F3}.stbl tr:first-child>:first-child{border-top-left-radius:5px}.stbl tr:first-child>:last-child{border-top-right-radius:5px}.stbl tr:last-child>:first-child{border-bottom-left-radius:5px}.stbl tr:last-child>:last-child{border-bottom-right-radius:5px}
+.stbl th{width:92px;text-align:left;font-weight:400;font-size:18px;color:var(--paper);background:var(--ink);padding:12px 14px;border-bottom:1px solid rgba(245,242,235,.25);vertical-align:top}
+.stbl td{padding:12px 16px;font-size:19px;line-height:1.6;border-bottom:1px solid rgba(38,41,43,.28)}
+.stbl tr:last-child th,.stbl tr:last-child td{border-bottom:0}
+.stbl td b{position:relative;z-index:0;font-weight:400}.stbl td b::before{content:"";position:absolute;left:-5px;right:-5px;top:-3px;bottom:-3px;z-index:-1;background:linear-gradient(90deg,rgba(255,214,10,.62),rgba(255,226,60,.72) 12%,rgba(255,222,40,.7) 88%,rgba(255,210,0,.6));border-radius:2px 6px 3px 7px / 6px 3px 7px 4px;transform:rotate(-.7deg) skewX(-5deg)}
+.stbl .wr th{color:var(--paper);background:#B5412C}
+.stbl .wr td{color:#B5412C}
+.duty .abyss{margin:0;padding:8px 8px 10px;background:#FBF8F3;border:1px solid rgba(38,41,43,.18);border-radius:8px;box-shadow:0 8px 20px rgba(38,41,43,.16)}
+.duty .abyss img{width:100%;aspect-ratio:560/365;object-fit:cover;border-radius:5px}
+.duty .abyss figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:8px;padding:6px 4px 0;border-top:1px dashed rgba(38,41,43,.25)}
+.duty .abyss small{font-family:var(--en);font-size:10px;letter-spacing:.22em;color:var(--sub)}
+.duty .abyss span{font-size:18px;line-height:1.2;color:var(--ink)}
+@media(max-width:760px){.sb{grid-template-columns:minmax(0,1fr)}.duty .abyss{width:min(280px,100%);justify-self:center}}
+@media(max-width:600px){.duty{padding:18px 14px 20px}.sh{gap:12px}.cal{width:58px}.cal b{font-size:28px}.sh h4{font-size:30px}.sh .st{font-size:10px;letter-spacing:.16em}.sh .fixd{display:none}.info{padding:12px 14px 14px 16px}.info p{font-size:18px}.week span{font-size:17px;padding:8px 0 10px}.week small{font-size:8px;letter-spacing:.1em}.week em{font-size:11px;padding:0 5px}.week em .d{display:none}.stbl th{width:70px;padding:10px 10px;font-size:15px}.stbl td{padding:10px 12px;font-size:18px}}
+.pcirc{position:relative;display:inline-block}.pcirc .pring{position:absolute;left:-16px;top:-11px;width:calc(100% + 40px);height:calc(100% + 22px);overflow:visible;pointer-events:none}@media(max-width:600px){.pcirc .pring{left:-10px;top:-10px;width:calc(100% + 34px);height:calc(100% + 20px)}}
+.pmark{position:relative;display:inline-block}.pmark .pline{position:absolute;left:-5px;right:-6px;bottom:-8px;width:calc(100% + 11px);height:14px;pointer-events:none}.pstar{position:absolute;left:100%;top:50%;width:38px;height:36px;margin:-20px 0 0 6px;transform:rotate(-6deg);pointer-events:none}</style>
+<div class="sec"><span class="no">02</span><h2>마력</h2><em>MANA</em></div>
+<div class="box duty"><div class="info" style="margin-top:0"><div class="ih"><span class="ii">i</span><b>정보</b><small>INFO</small></div><div class="ib"><p>아르테아 제국 상공 하늘섬에 위치한 엘리시스 아카데미. 섬이 계속 떠 있으려면 하늘섬 핵에 마력을 끊임없이 주입해야 한다.</p><span class="ith"><img src="img/w/island.jpg" alt="구름 위에 떠 있는 엘리시스 아카데미"></span></div></div><div class="sb"><table class="stbl"><tbody><tr><th>일정</th><td><span class="pcirc">하늘섬 핵 마력 주입<svg class="pring" viewBox="0 0 160 38" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="pcl3" x="-10%" y="-35%" width="120%" height="170%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.3" result="d"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.1 1.55" result="g"/><feComposite in="d" in2="g" operator="in"/></filter></defs><g filter="url(#pcl3)" fill="none" stroke="#2B66B5" stroke-linecap="round" stroke-linejoin="round"><path vector-effect="non-scaling-stroke" stroke-width="2.6" d="M120 35.5 C146 33,156 27,156 19.5 C156 10,124 2.5,80 2.5 C37 2.5,3 10,3 19.5 C3 29,37 36.5,80 36.5 C122 36.5,157 30,158 20"/><path vector-effect="non-scaling-stroke" stroke-width="2.2" stroke-opacity=".88" d="M158 20 C158.5 11,126 4.5,84 4.5 C42 4.5,7 11.5,7 21 C7 30,42 37.5,88 37.5 C124 37.5,148 34,166 28"/></g></svg></span></td></tr><tr><th>장소</th><td>심연의 동굴 안쪽 · 하늘섬 핵</td></tr><tr><th>순번</th><td>매주 다른 교수들과 돌아가며 진행</td></tr><tr><th>담당일</th><td><span class="pmark"><b>데인 — 매주 수요일</b><svg class="pline" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="pcl1" x="-10%" y="-60%" width="120%" height="220%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" result="d"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.1 1.55" result="g"/><feComposite in="d" in2="g" operator="in"/></filter></defs><g filter="url(#pcl1)" fill="none" stroke="#C4372A" stroke-linecap="round"><path stroke-width="3.4" d="M3 7 C 45 4.6, 95 9.2, 140 6.4 S 188 5.6, 197 7.2"/><path stroke-width="2.4" stroke-opacity=".85" d="M8 9.6 C 52 7.6, 104 10.8, 152 8.6 S 186 8.2, 194 9.4"/></g></svg><svg class="pstar" viewBox="0 0 42 40" aria-hidden="true"><defs><filter id="pcl2" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.1" result="d"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.9 1.6" result="g"/><feComposite in="d" in2="g" operator="in"/></filter></defs><path filter="url(#pcl2)" fill="none" stroke="#D7364A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M27.5 1.8 Q15.5 13.5 3.6 28.6 Q21 23.4 39.6 20.2 Q23.4 14.2 8 9.2 Q15.6 22.8 21.6 37.6 Q23.2 21 26.2 3.6"/></svg></span></td></tr><tr class="wr"><th>주입 후</th><td>마력이 고갈되어 급격한 피로를 느끼며 몸이 차가워진다.</td></tr></tbody></table><figure class="abyss"><img src="img/abyss-crop.jpg" alt="심연의 동굴"><figcaption><small>LOCATION</small><span>심연의 동굴</span></figcaption></figure></div></div>
+<div class="box mana-note">
+ <img src="img/dane-note.jpg" alt="머리카락이 푸른 별빛으로 물든 데인">
+ <div><span class="lb">MEMO</span><p>마력 공여를 받으면 머리카락이 은은한 <mark>푸른 별빛</mark>으로 물듦.</p><div class="info"><div class="ih"><span class="ii">i</span><b>정보</b><small>INFO</small></div><p>마력은 직접적인 피부접촉을 통해 서서히 스며들 듯 채워진다.</p></div></div>
+</div>
+<nav class="pager" aria-label="이전·다음 항목"><a href="#features">← <i>01</i> 주요 특징</a><a class="nx" href="#work"><i>03</i> 근무지 →</a></nav>
+</section>
+<section class="panel" id="p-work" hidden>
+<style>
+.wtop{width:min(460px,100%);margin:0 auto;padding:8px 8px 10px;background:#FBF8F3;border:1px solid rgba(38,41,43,.18);border-radius:8px;box-shadow:0 8px 20px rgba(38,41,43,.16)}.wtop img{display:block;width:100%;aspect-ratio:1200/360;object-fit:cover;border-radius:5px}.wtop figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:8px;padding:6px 4px 0;border-top:1px dashed rgba(38,41,43,.25)}.wtop small{font-family:var(--en);font-size:10px;letter-spacing:.22em;color:var(--sub)}.wtop span{font-size:18px;line-height:1.2;color:var(--ink)}
+.wmap{margin-top:22px;padding:14px}
+.wmap .wimg{display:block;width:100%}
+.wmap img{width:100%;aspect-ratio:1800/1005;object-fit:cover;border-radius:4px}
+.wmap .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin-top:10px;font-size:17px;color:var(--sub)}
+.wmap .cap b{font-weight:400;color:var(--ink)}
+.wgroup{margin-top:34px}
+.wgroup .kicker{padding-bottom:8px;margin-bottom:14px;border-bottom:1.2px dotted var(--sub)}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;align-items:start}.wcard{margin:0;min-width:0}.wcard>.wimg{width:100%}.wdesc{margin:10px 2px 0;padding-left:11px;border-left:2px solid #D6D0C4;font-size:17px;line-height:1.65;color:#3D4144;word-break:keep-all}.wplate{position:relative;aspect-ratio:760/228;border-radius:8px;background:#2F3336;color:#F5F2EB;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 2px 10px rgba(38,41,43,.18)}.wplate::after{content:"";position:absolute;inset:7px;border:1px dashed rgba(245,242,235,.38);border-radius:5px;pointer-events:none}.wplate b{font-weight:400;font-size:30px;letter-spacing:.04em}.wplate em{font-style:normal;font-family:var(--en);font-size:11px;letter-spacing:.24em;color:#BDB6A8}
+.wgrid .wimg{display:block;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px rgba(38,41,43,.18)}
+.wgrid img{display:block;width:100%;aspect-ratio:760/228;object-fit:cover}
+.zoom{position:fixed;inset:0;z-index:60;background:rgba(24,26,28,.95);display:flex;align-items:center;justify-content:center;padding:60px 12px 16px}
+.zoom[hidden]{display:none}
+.zoom .sc{max-width:100%;max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch}
+.zoom img{display:block;max-width:none;width:min(1100px,calc(100vw - 24px))}
+.zoom.big img{width:max(900px,min(1800px,calc(100vw - 24px)))}
+.zoom .x{position:fixed;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.zoom .t{position:fixed;top:18px;left:16px;color:var(--paper);font-size:20px}
+@media(max-width:600px){.wgrid{grid-template-columns:minmax(0,1fr);gap:18px}.wdesc{font-size:16px;margin-top:8px}.wplate b{font-size:26px}.wmap{padding:10px}}
+.wnote{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:16px 20px;border:2px solid #B5412C;border-radius:8px;background:rgba(181,65,44,.08)}.wnote .wn-ic{flex:none;width:40px;height:40px;border-radius:50%;background:#B5412C;color:var(--paper);display:grid;place-items:center;font:700 22px var(--en)}.wnote p{margin:0;font-size:20px;line-height:1.55}.wnote b{display:inline-block;background:#B5412C;color:var(--paper);font-weight:400;font-size:16px;padding:0 10px;border-radius:3px;margin-right:6px;vertical-align:2px}.wnote strong{font-weight:400;color:#B5412C;font-size:22px}@media(max-width:600px){.wnote{align-items:flex-start;padding:14px 14px;gap:12px}.wnote .wn-ic{width:34px;height:34px;font-size:19px}.wnote p{font-size:19px}}
+.wgrid{align-items:stretch}.wcard{margin:0;padding:8px 8px 10px;background:#FBF8F3;border:1px solid rgba(38,41,43,.18);border-radius:8px;box-shadow:0 8px 20px rgba(38,41,43,.16)}.wcard .wimg{border-radius:5px;box-shadow:none;overflow:hidden}.wcard .wplate{border-radius:5px;box-shadow:none}.wcap{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:8px;padding:6px 4px 0;border-top:1px dashed rgba(38,41,43,.25)}.wcap small{flex:none;font-family:var(--en);font-size:10px;letter-spacing:.22em;color:var(--sub)}.wcap span{font-size:18px;line-height:1.2;color:var(--ink);text-align:right}.wcard p.wdesc{margin:8px 4px 0;padding:0;border:0;font-size:17px;line-height:1.65;color:#3D4144;word-break:keep-all}.wmapc{margin-top:22px}.wmapc img{display:block;width:100%;aspect-ratio:1800/1005;object-fit:cover}.wnotice{border-color:#2E5E8C;background:rgba(46,94,140,.08)}.wnotice .wn-ic{background:#2E5E8C;color:#FBF8F3}.wnotice .wn-ic svg{width:22px;height:22px}.wnotice b{background:#2E5E8C}.wnotice strong{color:#2E5E8C}.wzb{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.zw{position:absolute;top:10px;right:12px;width:24px;height:24px;pointer-events:none;transition:transform .2s}.zglass{position:absolute;left:14.6%;top:14.6%;width:54.2%;height:54.2%;border-radius:50%;-webkit-backdrop-filter:blur(1.6px) brightness(1.18) saturate(1.25);backdrop-filter:blur(1.6px) brightness(1.18) saturate(1.25);box-shadow:inset 0 0 3px rgba(255,255,255,.55)}.zmag{position:absolute;inset:0;filter:drop-shadow(0 2px 2.5px rgba(0,0,0,.6)) drop-shadow(0 0 4px rgba(0,0,0,.28))}.zmag svg{display:block;width:100%;height:100%}.wzb:hover .zw{transform:scale(1.1)}@media(max-width:640px){.zw{top:8px;right:9px;width:21px;height:21px}}.wzb .wimg{display:block}.wzb:hover img{filter:brightness(1.06)}.wzb:focus-visible{outline:3px solid #2E5E8C;outline-offset:4px;border-radius:6px}.haunt{margin:26px 0 6px;padding:20px 22px 18px;background:#FBF8F3;border:1px solid rgba(38,41,43,.18);border-radius:8px;box-shadow:0 8px 20px rgba(38,41,43,.16)}.haunt svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.hh,.hah{display:flex;align-items:center;gap:12px}.hh{padding-bottom:12px;border-bottom:1.5px solid var(--ink)}.hh b,.hah b{display:block;font-size:22px;line-height:1.1;color:var(--ink)}.hh em,.hah em{display:block;margin-top:3px;font-style:normal;font-family:var(--en);font-size:10px;letter-spacing:.22em;color:#2E5E8C}.hah em{color:var(--red)}.hico{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#2E5E8C;color:#F5F2EB}.hico.off{background:var(--red)}.hlist{list-style:none;margin:0;padding:0}.hlist li{display:flex;gap:14px;align-items:flex-start;padding:14px 4px;border-bottom:1px dashed rgba(38,41,43,.25)}.hdi{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1.5px solid #2E5E8C;color:#2E5E8C;background:#EEF3F8}.hdi.off{border-color:var(--red);color:var(--red);background:#F8ECE9;width:30px;height:30px}.hdi.off svg{width:18px;height:18px}.hlist b{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;font-size:19px;color:var(--ink)}.hlist b small{font-size:14px;font-weight:400;color:#2E5E8C;padding:1px 8px;border:1px solid rgba(46,94,140,.4);border-radius:20px}.hlist p{margin:5px 0 0;font-size:16px;line-height:1.65;color:#3D4144;word-break:keep-all}.hav{margin-top:16px;padding:14px 16px 12px;border-radius:6px;background:rgba(181,65,44,.06);border:1px solid rgba(181,65,44,.28)}.hah b{font-size:19px}.hah .hico{width:34px;height:34px}.hah .hico svg{width:19px;height:19px}.hx{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:8px}.hx li{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#FBF8F3;border-radius:6px;border:1px solid rgba(181,65,44,.2)}.hx b{font-size:17px;color:var(--ink);white-space:nowrap}.hx li>span:last-child{font-size:14px;color:#6B5A55;line-height:1.4}.hnote{margin:10px 2px 0;font-size:15.5px;color:#5A4440;line-height:1.6;word-break:keep-all}.dmark{display:inline-flex;align-items:center;gap:4px;margin-right:auto;padding:2px 9px 2px 6px;border-radius:20px;background:#2E5E8C;color:#F5F2EB;font-size:13px;line-height:1.35;white-space:nowrap}.dmark svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.dmark.off{background:var(--red)}.wcap .dmark{color:#fff;font-size:13px;text-align:left}.wdl{margin:8px 4px 0;padding:0}.wdl div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px;padding:5px 0;border-top:1px dotted rgba(38,41,43,.3)}.wdl div:first-child{border-top:0}.wdl dt{font-size:14px;color:#2E5E8C;padding-top:2px}.wdl dd{margin:0;font-size:15.5px;line-height:1.55;color:#3D4144;word-break:keep-all}@media(max-width:640px){.haunt{padding:16px 14px 14px}.hx{grid-template-columns:1fr}.hlist b{font-size:18px}}.hx li.hgrp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px;align-items:center;padding:10px 12px}.hgi{display:flex;flex-direction:column;gap:8px}.hxi{display:flex;align-items:center;gap:10px}.hxi>span:last-child{font-size:14px;color:#6B5A55;line-height:1.4}.hwhy{margin:0;padding:6px 0 6px 16px;border-left:2px solid rgba(181,65,44,.45);font-size:15.5px;color:#5A4440;line-height:1.6;word-break:keep-all}@media(max-width:640px){.hx li:not(.hgrp){flex-wrap:wrap;row-gap:4px}.hx li:not(.hgrp)>span:last-child{flex:1 1 100%;padding-left:40px}.hx li.hgrp{grid-template-columns:1fr}.hwhy{padding:8px 0 0;border-left:0;border-top:1px dashed rgba(181,65,44,.4)}}.hlist p,.hx li>span:last-child,.hxi>span:last-child,.hwhy{font-weight:700}.hlist{margin-top:14px;padding:2px 16px;background:#EEEDEA;border:1px solid rgba(38,41,43,.16);border-radius:6px}.hlist li:last-child{border-bottom:0}</style>
+<div class="sec"><span class="no">03</span><h2>근무지</h2><em>WORKPLACE</em></div>
+<figure class="wtop"><img src="img/w/academy.jpg" alt="엘리시스 마법 아카데미 전경"><figcaption><small>LOCATION</small><span>엘리시스 마법 아카데미</span></figcaption></figure>
+<section class="haunt" aria-label="데인 선호 장소"><div class="hh"><span class="hico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.2" r="2.4"/></svg></span><div><b>데인 선호 장소</b><em>FAVORITE SPOTS</em></div></div><ul class="hlist"><li><span class="hdi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4.5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1V21M3.5 21h17"/><path d="M14.6 12.4v.01" stroke-width="2.4"/></svg></span><div><b>교수실<small>에티아 홀 안</small></b><p>공강에도, 휴일에도 머무는 곳. 수도에 가지 않는 휴일은 대부분 이곳에서 보낸다.</p></div></li><li><span class="hdi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M6.5 16l4-4.5 3 3 2-2 2.5 3.5"/><circle cx="15.5" cy="9" r="1.3"/></svg></span><div><b>루미나 갤러리</b><p>예술품 감상에 큰 열정이 있다기보다, 아카데미에서 제일 조용하고 공기가 쾌적해서 수업 사이 30분 정도 걷기 좋은 산책 코스로 쓴다.</p></div></li><li><span class="hdi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5V11a8 8 0 0 1 16 0v9.5zM4 20.5h16M12 3v17.5M4.8 8h14.4M4 13.5h16"/></svg></span><div><b>유리 온실<small>미드나잇 가든 안쪽</small></b><p>데인이 교내에서 가끔 들르는 은신처. 낮에는 학생들 발길이 뜸하고 유리 너머로 햇볕이 들어 따뜻해서</p></div></li><li><span class="hdi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.5h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 11h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"/></svg></span><div><b>교내 카페</b><p>오래 앉아 있진 않고, 수업 전후로 달거나 따뜻한 음료만 잠깐 들러 챙겨 나가는 정도.</p></div></li></ul><div class="hav"><div class="hah"><span class="hico off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></span><div><b>절대 안 가는 곳</b><em>OFF-LIMITS</em></div></div><ul class="hx"><li class="hgrp"><div class="hgi"><div class="hxi"><span class="hdi off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.6c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0M3 12.6c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0M3 17.6c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0"/></svg></span><b>고요의 연못</b><span>속마음이 멋대로 튀어나옴</span></div><div class="hxi"><span class="hdi off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l5 6.5h-2.6L18 14h-3l3.5 4.5h-13L9 14H6l3.6-4.5H7z"/><path d="M12 18.5v3"/></svg></span><b>고요의 숲</b><span>가장 깊은 내면과 마주함</span></div></div><p class="hwhy">속마음 들추는 걸 극도로 피곤해해서 일부러 동선에서 뺀다.</p></li><li><span class="hdi off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 18.75L9 5.25l3 4 2.5-3.5 7 13z"/><path d="M9.5 18.75c0-2.6 1.2-4.5 2.5-4.5s2.5 1.9 2.5 4.5"/></svg></span><b>심연의 동굴</b><span>하늘섬 핵이 있는 곳. 수요일마다 마력 주입하러 가는 것도 지긋지긋함</span></li></ul></div></section>
+<figure class="wcard wmapc"><div class="wimg"><img src="img/w/map.jpg" alt="엘리시스 아카데미 캠퍼스 지도"></div><figcaption class="wcap"><small>MAP</small><span>엘리시스 아카데미 캠퍼스 지도</span></figcaption></figure>
+<div class="wgroup"><div class="kicker">캠퍼스<em>CAMPUS</em></div><div class="wgrid"><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="에티아 홀" aria-label="에티아 홀 크게 보기"><img src="img/w/etia.jpg" alt="에티아 홀" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg1)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>에티아 홀</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 중앙 남쪽, 정문에서 넓은 계단을 오르면 닿는 본관</dd></div><div><dt>구조</dt><dd>첨탑이 솟은 고딕 양식 건물, 붉은 카펫이 깔린 중앙 통로와 양옆의 좌석</dd></div><div><dt>환경</dt><dd>스테인드글라스로 쏟아지는 색색의 빛, 금빛 샹들리에, 웅장하고 엄숙한 분위기</dd></div><div><dt>용도</dt><dd>대강당, 마법을 연구하는 다양한 학부, 교수실</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마법 이론 대강의실" aria-label="마법 이론 대강의실 크게 보기"><img src="img/w/lecture.jpg" alt="마법 이론 대강의실" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg2)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마법 이론 대강의실</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>에티아 홀 북쪽, 첨탑이 솟은 강의동</dd></div><div><dt>구조</dt><dd>중앙 교단을 둥글게 둘러싼 계단식 좌석, 높은 아치형 창</dd></div><div><dt>환경</dt><dd>창으로 쏟아지는 밝은 햇살, 교단 위에 놓인 천구 모형</dd></div><div><dt>용도</dt><dd>마법 이론을 배우는 곳</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마법 실습실" aria-label="마법 실습실 크게 보기"><img src="img/w/practice.jpg" alt="마법 실습실" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg3)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마법 실습실</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>마법 이론 대강의실과 같은 강의동</dd></div><div><dt>구조</dt><dd>길게 뻗은 넓은 홀, 양옆으로 늘어선 마력 결정 유리 기둥, 2층 회랑</dd></div><div><dt>용도</dt><dd>실전 마법을 배우는 곳</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="별빛 기록실" aria-label="별빛 기록실 크게 보기"><img src="img/w/archive.jpg" alt="별빛 기록실" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg4)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>별빛 기록실</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>강의동 동쪽, 루미나 갤러리 위쪽</dd></div><div><dt>구조</dt><dd>둥글게 둘러선 높은 책장, 밤하늘이 비치는 둥근 천장, 혼천의와 망원경이 놓인 책상</dd></div><div><dt>환경</dt><dd>별빛처럼 은은하게 빛나는 책장, 어둑하고 고요한 공기</dd></div><div><dt>용도</dt><dd>과거 엘리시스 아카데미의 주요 사건과 학생들의 추억이 마법으로 기록된 장소</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="루미나 갤러리" aria-label="루미나 갤러리 크게 보기"><img src="img/w/gallery.jpg" alt="루미나 갤러리" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg5)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.2" r="2.4"/></svg>선호</span><span>루미나 갤러리</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 동쪽, 돔 지붕 건물과 유리 전시관</dd></div><div><dt>구조</dt><dd>길게 뻗은 아치형 회랑, 양옆으로 늘어선 조각상과 액자, 유리 진열장</dd></div><div><dt>환경</dt><dd>금빛 샹들리에, 대리석 바닥에 비치는 빛, 조용하고 쾌적한 공기</dd></div><div><dt>용도</dt><dd>예술품이 전시된 곳</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="플레어 라운지" aria-label="플레어 라운지 크게 보기"><img src="img/w/lounge.jpg" alt="플레어 라운지" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg6)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>플레어 라운지</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 한가운데, 에티아 홀과 강의동 사이 광장 옆</dd></div><div><dt>구조</dt><dd>유리 돔 천장, 둥근 아치 창, 줄지어 놓인 테이블과 의자</dd></div><div><dt>환경</dt><dd>유리 천장으로 쏟아지는 햇살, 천장에 매달린 마력 결정</dd></div><div><dt>용도</dt><dd>커뮤니티 공간</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="교내 카페" aria-label="교내 카페 크게 보기"><img src="img/w/cafe.jpg" alt="교내 카페" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg7)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.2" r="2.4"/></svg>선호</span><span>교내 카페</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 중앙 동쪽, 루미나 갤러리 아래</dd></div><div><dt>구조</dt><dd>유리 천장을 얹은 원형 홀, 2층 회랑과 곡선 계단, 긴 카운터</dd></div><div><dt>환경</dt><dd>밝게 쏟아지는 햇살, 유리 천장 너머로 보이는 떠 있는 섬</dd></div><div><dt>용도</dt><dd>커뮤니티 공간</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="복도" aria-label="복도 크게 보기"><img src="img/w/hallway.jpg" alt="복도" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg8)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>복도</span></figcaption><dl class="wdl"><div><dt>구조</dt><dd>아치형 천장이 길게 이어진 회랑, 한쪽 벽을 따라 늘어선 큰 창</dd></div><div><dt>환경</dt><dd>창으로 비스듬히 드는 햇살, 천장에 매달린 등불</dd></div><div><dt>용도</dt><dd>건물과 건물을 잇는 통로</dd></div></dl></figure><figure class="wcard"><div class="wplate"><b>교수실</b><em>PROFESSOR’S OFFICE</em></div><figcaption class="wcap"><small>LOCATION</small><span class="dmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.2" r="2.4"/></svg>선호</span><span>교수실</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>에티아 홀 안</dd></div><div><dt>구조</dt><dd>학생들과 면담하는 응접실과 개인 침실 공간 분리</dd></div><div><dt>용도</dt><dd>교수 개인실</dd></div></dl></figure></div></div>
+<div class="wgroup"><div class="kicker">야외<em>OUTDOORS</em></div><div class="wgrid"><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="미드나잇 가든" aria-label="미드나잇 가든 크게 보기"><img src="img/w/garden.jpg" alt="미드나잇 가든" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg9)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.2" r="2.4"/></svg>선호</span><span>미드나잇 가든</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>아카데미 북쪽 끝에 위치한 고요한 정원</dd></div><div><dt>구조</dt><dd>중앙의 빛나는 분수, 분수 주변의 벤치, 안쪽의 유리 온실</dd></div><div><dt>환경</dt><dd>밤이 되면 별빛과 함께 빛나는 꽃들, 은은하게 흐르는 마법의 파동</dd></div><div><dt>용도</dt><dd>벤치에서 조용히 쉬거나 대화를 나눌 수 있음</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="고요의 연못" aria-label="고요의 연못 크게 보기"><img src="img/w/pond.jpg" alt="고요의 연못" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg10)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>기피</span><span>고요의 연못</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 북서쪽, 고요의 숲 가장자리</dd></div><div><dt>구조</dt><dd>버드나무에 둘러싸인 연못, 수면을 덮은 수련</dd></div><div><dt>환경</dt><dd>나뭇가지 사이로 쏟아지는 무지갯빛 햇살, 잔잔한 수면</dd></div><div><dt>특징</dt><dd>속마음이 자신도 모르게 튀어나와 진실한 대화를 나눌 수 있는 장소</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="고요의 숲" aria-label="고요의 숲 크게 보기"><img src="img/w/forest.jpg" alt="고요의 숲" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg11)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>기피</span><span>고요의 숲</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 북서쪽, 고요의 연못을 둘러싼 안개로 뒤덮인 숲</dd></div><div><dt>구조</dt><dd>울창한 나무들, 빛의 호수, 환영의 정원</dd></div><div><dt>환경</dt><dd>안개 낀 숲, 은은한 빛의 흐름, 고요한 바람 소리</dd></div><div><dt>위험 요소</dt><dd>환영에 의한 유혹, 길 잃음</dd></div><div><dt>자아 탐구</dt><dd>숲은 플레이어가 자신의 가장 깊은 내면과 마주함</dd></div><div><dt>환영과 진실</dt><dd>환영 속에서 중요한 선택을 내려야 하는 상황이 발생</dd></div><div><dt>랜덤 이벤트</dt><dd>숲을 탐험할 때마다 새로운 사건이 발생할 가능성</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="심연의 동굴" aria-label="심연의 동굴 크게 보기"><img src="img/w/abyss.jpg" alt="심연의 동굴" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg12" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg12)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span class="dmark off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>기피</span><span>심연의 동굴</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>캠퍼스 북동쪽, 마법의 탑 옆 바위산 속</dd></div><div><dt>구조</dt><dd>어두운 미로 형태, 깊이로 내려갈수록 위험도가 상승</dd></div><div><dt>환경</dt><dd>어둠, 축축한 공기, 환영, 정신 교란 현상</dd></div><div><dt>위험 요소</dt><dd>망각의 환영, 저주</dd></div><div><dt>하늘섬 핵</dt><dd>동굴 가장 안쪽에 있는 섬의 핵. 섬이 계속 떠 있도록 교수들이 매주 돌아가며 마력을 주입함</dd></div></dl></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="선착장" aria-label="선착장 크게 보기"><img src="img/w/dock.jpg" alt="선착장" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg13" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg13)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>선착장</span></figcaption><dl class="wdl"><div><dt>위치</dt><dd>정문 아래, 섬 남서쪽 가장자리의 부유선 승강장</dd></div><div><dt>구조</dt><dd>구름 위로 뻗은 다리형 부두, 정박한 비행선</dd></div><div><dt>환경</dt><dd>섬 아래로 펼쳐진 구름바다, 탁 트인 하늘</dd></div><div><dt>용도</dt><dd>부유선을 타고 수도로 오가는 출입구</dd></div></dl></figure></div></div>
+<div class="wnote wnotice" role="note" style="margin:34px 0 0"><span class="wn-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10v4a1 1 0 0 0 1 1H7l5 4V5L7 9H4.5a1 1 0 0 0-1 1z" fill="currentColor"/><path d="M15.6 8.6a4.8 4.8 0 0 1 0 6.8M18.4 5.9a8.6 8.6 0 0 1 0 12.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><p><b>공지</b> 마법의 탑 관련장소 · 기숙사는 <strong>크랙에서는 구현되어 있지 않습니다.</strong></p></div><div class="wgroup"><div class="kicker">마법의 탑<em>MAGIC TOWER</em></div><div class="wgrid"><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마법의 탑" aria-label="마법의 탑 크게 보기"><img src="img/w/tower.jpg" alt="마법의 탑" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg14)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마법의 탑</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마탑 내부" aria-label="마탑 내부 크게 보기"><img src="img/w/tower-in.jpg" alt="마탑 내부" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg15" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg15)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마탑 내부</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마탑 내부 얼음 층" aria-label="마탑 내부 얼음 층 크게 보기"><img src="img/w/tower-ice.jpg" alt="마탑 내부 얼음 층" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg16" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg16)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마탑 내부 얼음 층</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마탑 내부 어둠 층" aria-label="마탑 내부 어둠 층 크게 보기"><img src="img/w/tower-dark.jpg" alt="마탑 내부 어둠 층" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg17" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg17)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마탑 내부 어둠 층</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="마탑 내부 불꽃 층" aria-label="마탑 내부 불꽃 층 크게 보기"><img src="img/w/tower-fire.jpg" alt="마탑 내부 불꽃 층" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg18" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg18)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>마탑 내부 불꽃 층</span></figcaption></figure></div></div><div class="wgroup"><div class="kicker">기숙사<em>DORMITORIES</em></div><div class="wgrid"><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="기숙사 이그나" aria-label="기숙사 이그나 크게 보기"><img src="img/w/dorm-ignar.jpg" alt="기숙사 이그나" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg19" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg19)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>기숙사 이그나</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="기숙사 솔레아" aria-label="기숙사 솔레아 크게 보기"><img src="img/w/dorm-solea.jpg" alt="기숙사 솔레아" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg20" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg20)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>기숙사 솔레아</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="기숙사 제피라" aria-label="기숙사 제피라 크게 보기"><img src="img/w/dorm-zephyra.jpg" alt="기숙사 제피라" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg21" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg21)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>기숙사 제피라</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="기숙사 베가" aria-label="기숙사 베가 크게 보기"><img src="img/w/dorm-vega.jpg" alt="기숙사 베가" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg22" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg22)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>기숙사 베가</span></figcaption></figure><figure class="wcard"><button type="button" class="wzb wimg" data-zoom="기숙사 녹티아" aria-label="기숙사 녹티아 크게 보기"><img src="img/w/dorm-noctia.jpg" alt="기숙사 녹티아" loading="lazy"><span class="zw" aria-hidden="true"><span class="zglass"></span><span class="zmag"><svg viewBox="0 0 24 24"><defs><linearGradient id="zg23" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".55" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs><circle cx="10" cy="10" r="6.5" fill="url(#zg23)"/><path d="M6.3 8.6a4 4 0 0 1 2.7-2.9" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="1.3" stroke-linecap="round"/><circle cx="12.6" cy="12.8" r=".7" fill="#fff" fill-opacity=".7"/><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 15l5.6 5.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span></span></button><figcaption class="wcap"><small>LOCATION</small><span>기숙사 녹티아</span></figcaption></figure></div></div>
+
+
+<nav class="pager" aria-label="이전·다음 항목"><a href="#mana">← <i>02</i> 마력</a><a class="nx" href="#life"><i>04</i> 생활 →</a></nav>
+</section>
+<section class="panel" id="p-life" hidden>
+<style>
+.life{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.card{align-items:center}.routine .ltbl{margin-top:22px}.cal.clk svg{display:block;width:25px;height:25px;margin:10px auto 9px;color:var(--ink)}.sched .cal{width:52px;border-width:1.4px;border-radius:5px;box-shadow:0 3px 0 -1px #E4DCCB,0 3px 0 0 rgba(38,41,43,.35)}.sched .cal i{font-size:8px;letter-spacing:.14em;padding:2px 0 1px}.cal .cg{display:grid;grid-template-columns:repeat(3,7px);gap:4px;justify-content:center;padding:8px 0 7px}.cal .cg span{display:block;height:7px;border-radius:1.5px;background:var(--ink);opacity:.78}.ltbl{width:100%;border-collapse:separate;border-spacing:0;border:1.4px solid var(--ink);border-radius:6px;background:#FBF8F3}.ltbl tr:first-child>:first-child{border-top-left-radius:5px}.ltbl tr:first-child>:last-child{border-top-right-radius:5px}.ltbl tr:last-child>:first-child{border-bottom-left-radius:5px}.ltbl tr:last-child>:last-child{border-bottom-right-radius:5px}.ltbl th{width:120px;text-align:left;vertical-align:top;font-weight:400;font-size:20px;color:var(--paper);background:var(--ink);padding:14px 16px;border-bottom:1px solid rgba(245,242,235,.25)}.ltbl th small{display:block;margin-top:2px;font-family:var(--en);font-size:10px;letter-spacing:.2em;color:#BDB6A8}.ltbl td{padding:12px 18px;border-bottom:1px solid rgba(38,41,43,.28)}.ltbl tr:last-child th,.ltbl tr:last-child td{border-bottom:0}.ltbl dl{margin:0}.ltbl dl div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:4px 0}.ltbl dt{font-size:16px;color:var(--sub);padding-top:2px}.ltbl dd{margin:0;font-size:19px;line-height:1.6;color:var(--ink);word-break:keep-all}.ltbl td p{margin:4px 0;font-size:19px;line-height:1.6}.ltbl .wr th{background:#B5412C}.ltbl .wr th small{color:#F2C9BE}.ltbl .wr td p{color:#B5412C}
+.card{display:flex;gap:16px;align-items:flex-start;padding:14px 22px}
+.card .disc{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.card .disc svg{width:24px;height:24px}
+.card h4{font-family:var(--hand);font-size:27px;line-height:1.1;margin:0 0 2px}
+.card p{margin:0;font-size:19px}
+@media(max-width:760px){.life{grid-template-columns:minmax(0,1fr)}.sched .cal{width:44px}.cal.clk svg{width:20px;height:20px;margin:9px auto 8px}.sched .cal i{font-size:7px;letter-spacing:.1em}.cal .cg{grid-template-columns:repeat(3,6px);gap:3px;padding:7px 0 6px}.cal .cg span{height:6px}.ltbl th{width:72px;padding:12px 10px;font-size:17px}.ltbl th small{font-size:8px;letter-spacing:.1em}.ltbl td{padding:10px 12px}.ltbl dl div{grid-template-columns:minmax(0,1fr);gap:0;padding:5px 0}.ltbl dt{font-size:14px}.ltbl dd,.ltbl td p{font-size:17px}.card{padding:12px 14px;gap:12px}.card .disc{width:38px;height:38px}.card .disc svg{width:21px;height:21px}}
+.life p.rel{display:flex;align-items:baseline;gap:10px;margin:0}.life p.rel+p.rel{margin-top:6px}.rk{flex:none;display:inline-block;padding:0 8px;border:1px solid rgba(38,41,43,.35);border-radius:20px;font-size:13px;line-height:1.5;color:#4A4E51}</style>
+<div class="sec"><span class="no">04</span><h2>생활</h2><em>DAILY LIFE</em></div>
+<div class="box duty sched"><div class="sh"><div class="cal" aria-hidden="true"><i>WEEKLY</i><span class="cg"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span></div><div><h4>고정 스케줄</h4><span class="st">SCHEDULE</span></div></div><div class="week" aria-label="주간 일정"><span>월<small>MON</small></span><span>화<small>TUE</small><em class="c">이론<i class="d"> 강의</i></em></span><span class="on">수<small>WED</small><em class="c">이론<i class="d"> 강의</i></em><em class="m"><i class="d">마력 </i>주입</em></span><span>목<small>THU</small></span><span>금<small>FRI</small><em class="p">실습<i class="d"> 강의</i></em></span><span>토<small>SAT</small></span><span>일<small>SUN</small></span></div><div class="obs" role="note"><span class="ol"><i aria-hidden="true"></i>OBSERVER'S COMMENT</span><p>목요일은 무조건 마력 회복용 + <span class="nw">토·일·월 3연휴</span> 확보라는 극도로 자기 편의적인 시간표다.</p></div></div>
+<div class="routine box duty sched">
+ <div class="sh"><div class="cal clk" aria-hidden="true"><i>DAILY</i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.2V12l3.2 2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h4>생활 패턴</h4><span class="st">ROUTINE</span></div></div>
+ <table class="ltbl"><tbody>
+  <tr><th>공강<small>FREE PERIOD</small></th><td><dl>
+   <div><dt>머무는 곳</dt><dd>미드나잇 가든 안쪽 유리온실&nbsp;· 교내 카페&nbsp;· 교수실</dd></div>
+   <div><dt>하는 일</dt><dd>교내 인적 드문 곳 산책&nbsp;· 낮잠</dd></div>
+  </dl></td></tr>
+  <tr><th>휴일<small>DAYS OFF</small></th><td><dl>
+   <div><dt>머무는 곳</dt><dd>교수실</dd></div>
+   <div><dt>외출</dt><dd>부유선을 타고 수도로 잠깐 나가 쇼핑</dd></div>
+   <div><dt>본가</dt><dd>가지 않음. 가족 모임이 있을 때만 방문</dd></div>
+  </dl></td></tr>
+  <tr class="wr"><th>수요일<small>WEDNESDAY</small></th><td><p>하늘섬 핵 마력 주입</p></td></tr>
+  <tr><th>목요일<small>THURSDAY</small></th><td><p>밤새 마력이 빠진 여파로 한낮까지 침실 커튼을 쳐 두고 잠.</p></td></tr>
+ </tbody></table>
+</div>
+<div class="life">
+ <div class="box card"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 H18 M6 21 H18"></path><path d="M7.5 3 C7.5 8 12 9 12 12 C12 15 7.5 16 7.5 21"></path><path d="M16.5 3 C16.5 8 12 9 12 12 C12 15 16.5 16 16.5 21"></path><path d="M9.6 19.6 Q12 16.4 14.4 19.6 Z" fill="#F5F2EB" stroke="none"></path></svg></span><div><h4>수업 태도</h4><p>무성의 함. 학생들의 질문을 귀찮아 함.<br>수업이 끝나기 10분 전부터 교재를 덮고 나갈 준비를 끝냄.</p></div></div>
+ <div class="box card"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5 V20 M8 20 H16 M4.5 7 H19.5"></path><circle cx="12" cy="4" r="1.1"></circle><path d="M4.5 7 L2.4 13 M4.5 7 L6.6 13 M2 13 Q4.5 16.2 7 13 Z"></path><path d="M19.5 7 L17.4 13 M19.5 7 L21.6 13 M17 13 Q19.5 16.2 22 13 Z"></path></svg></span><div><h4>인간관계</h4><p class="rel"><span class="rk">교내</span>친한 제자 · 교직원 없음.</p><p class="rel"><span class="rk">교외</span>놀 거리가 있으면 모이고 없으면 연락 안하는 귀족 친구 무리. 연회와 사냥, 밤의 유흥까지 함께 즐기지만, 속을 터놓는 상대는 없음.</p></div></div>
+ <div class="box card"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8.5 H15 V21 H4.5 Z"></path><path d="M8 5.5 H18.5 V18"></path><path d="M7 12 H12.5 M7 15 H12.5 M7 18 H10.5"></path><path d="M21.5 2.5 C18 3.5 16.2 6.4 15.6 9.6 L16.4 10.2 C19.4 9 21.2 6.4 21.5 2.5 Z"></path></svg></span><div><h4>교수실</h4><p>채점지 · 공문 · 편지 등을 책상 한구석에 대충 쌓아 둠.<br>후작가 기준에 맞는 고가의 물건들로 채워져 있음.</p></div></div>
+</div>
+<nav class="pager" aria-label="이전·다음 항목"><a href="#work">← <i>03</i> 근무지</a><a class="nx" href="#talk"><i>05</i> 대화 스타일 →</a></nav>
+</section>
+<section class="panel" id="p-talk" hidden>
+<style>
+.box.talk{border-radius:8px;overflow:hidden}
+.talk .tr{display:grid;grid-template-columns:30px 130px minmax(0,1fr);gap:14px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line)}
+.talk .tr:last-child{border-bottom:0}
+.talk svg{width:28px;height:28px}
+.talk b{font-weight:400;font-size:20px;color:var(--sub)}
+.talk p{margin:0;font-family:var(--hand);font-size:24px;line-height:1.25}
+.quote{margin-top:22px;background:var(--ink);color:var(--paper);padding:30px 34px 26px;outline:1px solid rgba(245,242,235,.35);outline-offset:-8px;border-radius:10px}
+.quote .lb{font-family:var(--en);font-size:14px;letter-spacing:.24em;color:#D6D0C4}
+.quote blockquote{margin:16px 0 10px;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:clamp(23px,2.9vw,30px);line-height:1.6;letter-spacing:-.01em;text-wrap:balance;word-break:keep-all}
+.quote blockquote::before{content:"\201C";display:block;font-family:Georgia,serif;font-size:44px;line-height:.6;color:#D6D0C4;margin-bottom:10px}
+.quote cite{display:block;text-align:right;font-style:normal;font-family:'Pinyon Script',cursive;font-size:34px}
+@media(max-width:600px){.talk .tr{grid-template-columns:26px minmax(0,1fr);padding:14px 16px;row-gap:2px}.talk .tr p{grid-column:2}.quote{padding:24px 20px 20px}}
+</style>
+<div class="sec"><span class="no">05</span><h2>대화 스타일</h2><em>SPEECH STYLE</em></div>
+<div class="box talk">
+ <div class="tr"><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5 H20 V15.5 H11 L6.5 19.5 V15.5 H4 Z"></path></svg><b>기본 어조</b><p>건조하고 차분함</p></div>
+ <div class="tr"><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5 H20 V15.5 H11 L6.5 19.5 V15.5 H4 Z"></path></svg><b>공적 자리</b><p>격식 있는 존댓말</p></div>
+ <div class="tr"><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5 H20 V15.5 H11 L6.5 19.5 V15.5 H4 Z"></path></svg><b>표현</b><p>과격하거나 자극적인 말을 사용하지 않음.</p></div>
+</div>
+<div class="quote">
+ <div class="lb">예시 대사 · SAMPLE DIALOGUE</div>
+ <blockquote>그래, 정식으로 물려받을 자리가 있는 사람은 역시 기준이 다르네.</blockquote>
+ <cite>— Dane Innes</cite>
+</div>
+
+
+<nav class="pager" aria-label="이전·다음 항목"><a href="#life">← <i>04</i> 생활</a><a class="nx" href="#rep"><i>06</i> 교내 평판 →</a></nav>
+</section>
+<section class="panel" id="p-rep" hidden>
+<style>
+.lwrap{filter:drop-shadow(0 1px 0 rgba(38,41,43,.07)) drop-shadow(0 9px 12px rgba(38,41,43,.13))}
+.letter{position:relative;--lh:46px;background:#FBF8F3;border:1px solid rgba(38,41,43,.16);border-radius:3px;padding:26px 40px 34px 64px;clip-path:polygon(0 0,100% 0,100% calc(100% - 38px),calc(100% - 38px) 100%,0 100%)}.letter::before{content:"";position:absolute;top:0;bottom:0;left:44px;width:1.5px;background:rgba(181,65,44,.45)}.letter::after{content:"";position:absolute;right:-1px;bottom:-1px;width:38px;height:38px;background:linear-gradient(to bottom right,#F3EEE6 0%,#E6DDD0 44%,#DCD2C4 50%,transparent 50%);border-top-left-radius:6px;filter:drop-shadow(-2px -2px 2px rgba(38,41,43,.16))}.letter .lh{display:flex;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:6px;border-bottom:3px double rgba(38,41,43,.55);font-family:var(--en);font-size:12px;letter-spacing:.26em;color:var(--sub)}.letter .lh svg{width:20px;height:20px}.letter .lh span{margin-left:auto;font-family:'Pinyon Script',cursive;font-size:24px;letter-spacing:0;color:var(--ink)}.rep{position:relative;margin:0;padding-bottom:calc(var(--lh) * 2);font-family:var(--hand);font-size:26px;line-height:var(--lh);background:repeating-linear-gradient(to bottom,transparent 0 calc(var(--lh) - 1px),rgba(70,110,150,.28) calc(var(--lh) - 1px) var(--lh))}
+.coupon{position:relative;margin-top:30px;border:1.6px dashed var(--sub);padding:28px 150px 26px 30px}
+.coupon .sc{position:absolute;top:-17px;left:26px;width:34px;height:34px;background:var(--paper);padding:2px}
+.coupon .ttl{position:absolute;top:-15px;right:30px;background:var(--paper);padding:0 8px;font-size:18px;color:var(--sub)}
+.coupon p{margin:0;font-size:21px}
+.coupon .sig{margin-top:10px}.coupon .sig span{white-space:nowrap}
+.coupon .sgw{position:relative;display:inline-block;margin-left:4px}.coupon .sig .sgi{position:absolute;left:-6px;top:50%;width:96px;height:40px;transform:translate(0,-56%) rotate(-4deg);pointer-events:none}.coupon .sig .sgi svg{display:block;width:100%;height:100%}
+.coupon .seal{position:absolute;right:26px;top:50%;width:104px;height:104px;margin-top:-52px;filter:drop-shadow(0 3px 4px rgba(30,20,50,.3))}
+@media(max-width:600px){.letter{--lh:38px;padding:20px 18px 28px 40px}.letter::before{left:26px}.letter .lh{font-size:10px;letter-spacing:.18em}.letter .lh span{font-size:20px}.rep{font-size:22px}.coupon{padding:26px 18px 110px}.coupon .seal{top:auto;bottom:14px;margin:0;width:86px;height:86px;right:18px}}
+.coupon .dg{font-weight:700;color:#2E5E8C}
+</style>
+<div class="sec"><span class="no">06</span><h2>교내 평판</h2><em>REPUTATION</em></div>
+<div class="lwrap"><div class="letter"><div class="lh">ELYSIS ACADEMY OF MAGIC<span>Reputation</span></div><p class="rep">뛰어난 두뇌와 마법 재능을 지녔으며, 실력은 압도적이나, 무성의한 수업 태도와 학생들의 일에 진지하게 애쓰지 않는 태도 탓에 은근히 재수 없다는 평.</p></div></div>
+<div class="coupon">
+ <span class="sc"><svg viewBox="0 0 24 24" fill="none" stroke="#26292B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6.5" r="3"></circle><circle cx="6" cy="17.5" r="3"></circle><path d="M8.6 8 L21 17.6 M8.6 16 L21 6.4"></path></svg></span><span class="ttl">확인란</span>
+ <p>상기 인물을 작자 마음속 <b class="dg">C등급</b> 인간으로 평가하였으며 이를 관찰자가 인증 합니다.</p>
+ <p class="sig"><span>아르테아력 527년 12월 19일</span> <span>작자 본인: wkrwk <span class="sgw">(서명)<i class="sgi"><svg viewBox="0 0 120 50" role="img" aria-label="wkrwk 서명"><g fill="none" stroke="#1F2E4A" stroke-linecap="round" stroke-linejoin="round"><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width="1.9"/><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width=".9" transform="translate(.7 -.5)" stroke-opacity=".7"/><path d="M94 9 L97 7.5" stroke-width="1.3"/></g></svg></i></span></span></p>
+ <span class="seal"><svg viewBox="-5 -5 130 130" aria-hidden="true"><defs><radialGradient id="wxdn" cx="38%" cy="32%" r="78%"><stop offset="0" stop-color="#A8412F"></stop><stop offset=".55" stop-color="#8E2F23"></stop><stop offset="1" stop-color="#6B2219"></stop></radialGradient><path id="rpdn" d="M60 60 m-33.5 0 a33.5 33.5 0 1 1 67 0 a33.5 33.5 0 1 1 -67 0"></path><linearGradient id="shdn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"></stop><stop offset=".5" stop-color="#fff" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".18"></stop></linearGradient><radialGradient id="dkdn" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#8E2F23"></stop><stop offset="1" stop-color="#6B2219"></stop></radialGradient></defs><path d="M115.59 56.85 Q115.21 60.00 114.57 63.04 Q113.92 66.08 112.64 68.90 Q111.35 71.72 109.77 74.29 Q108.19 76.86 107.09 79.50 Q105.99 82.15 105.44 85.18 Q104.89 88.21 103.98 91.28 Q103.07 94.35 101.04 96.68 Q99.01 99.01 96.20 100.44 Q93.39 101.87 90.71 103.24 Q88.03 104.61 85.76 106.70 Q83.50 108.79 81.11 111.16 Q78.73 113.52 75.78 114.87 Q72.83 116.23 69.55 115.97 Q66.28 115.71 63.14 114.55 Q60.00 113.40 57.11 112.37 Q54.22 111.34 51.42 110.58 Q48.63 109.81 45.92 108.89 Q43.22 107.96 40.58 106.89 Q37.93 105.82 35.00 105.13 Q32.07 104.45 28.55 104.15 Q25.03 103.86 21.45 103.00 Q17.86 102.14 15.47 99.78 Q13.07 97.42 12.52 93.80 Q11.97 90.18 12.44 86.43 Q12.92 82.67 12.95 79.56 Q12.97 76.45 12.02 73.81 Q11.07 71.17 9.86 68.48 Q8.64 65.79 7.93 62.89 Q7.21 60.00 6.91 56.99 Q6.60 53.98 6.33 50.84 Q6.06 47.69 6.15 44.44 Q6.25 41.19 7.47 38.24 Q8.68 35.29 11.06 33.02 Q13.44 30.75 16.04 28.88 Q18.63 27.01 20.64 24.83 Q22.65 22.65 24.35 20.04 Q26.05 17.43 28.31 15.30 Q30.57 13.16 33.60 12.32 Q36.64 11.48 39.85 11.53 Q43.06 11.58 45.93 11.26 Q48.80 10.93 51.49 9.66 Q54.18 8.38 57.09 6.89 Q60.00 5.40 63.15 4.71 Q66.31 4.02 69.49 4.27 Q72.66 4.52 75.77 5.27 Q78.89 6.02 81.84 7.27 Q84.79 8.52 87.16 10.76 Q89.53 13.00 90.95 16.21 Q92.36 19.42 93.30 22.59 Q94.23 25.77 95.87 27.93 Q97.51 30.09 100.46 31.40 Q103.42 32.72 106.82 34.27 Q110.22 35.81 112.57 38.30 Q114.91 40.78 115.64 43.96 Q116.36 47.14 116.16 50.41 Q115.96 53.69 115.59 56.85Z" fill="#000" fill-opacity=".22" transform="translate(1.6 2.6)"></path><path d="M115.59 56.85 Q115.21 60.00 114.57 63.04 Q113.92 66.08 112.64 68.90 Q111.35 71.72 109.77 74.29 Q108.19 76.86 107.09 79.50 Q105.99 82.15 105.44 85.18 Q104.89 88.21 103.98 91.28 Q103.07 94.35 101.04 96.68 Q99.01 99.01 96.20 100.44 Q93.39 101.87 90.71 103.24 Q88.03 104.61 85.76 106.70 Q83.50 108.79 81.11 111.16 Q78.73 113.52 75.78 114.87 Q72.83 116.23 69.55 115.97 Q66.28 115.71 63.14 114.55 Q60.00 113.40 57.11 112.37 Q54.22 111.34 51.42 110.58 Q48.63 109.81 45.92 108.89 Q43.22 107.96 40.58 106.89 Q37.93 105.82 35.00 105.13 Q32.07 104.45 28.55 104.15 Q25.03 103.86 21.45 103.00 Q17.86 102.14 15.47 99.78 Q13.07 97.42 12.52 93.80 Q11.97 90.18 12.44 86.43 Q12.92 82.67 12.95 79.56 Q12.97 76.45 12.02 73.81 Q11.07 71.17 9.86 68.48 Q8.64 65.79 7.93 62.89 Q7.21 60.00 6.91 56.99 Q6.60 53.98 6.33 50.84 Q6.06 47.69 6.15 44.44 Q6.25 41.19 7.47 38.24 Q8.68 35.29 11.06 33.02 Q13.44 30.75 16.04 28.88 Q18.63 27.01 20.64 24.83 Q22.65 22.65 24.35 20.04 Q26.05 17.43 28.31 15.30 Q30.57 13.16 33.60 12.32 Q36.64 11.48 39.85 11.53 Q43.06 11.58 45.93 11.26 Q48.80 10.93 51.49 9.66 Q54.18 8.38 57.09 6.89 Q60.00 5.40 63.15 4.71 Q66.31 4.02 69.49 4.27 Q72.66 4.52 75.77 5.27 Q78.89 6.02 81.84 7.27 Q84.79 8.52 87.16 10.76 Q89.53 13.00 90.95 16.21 Q92.36 19.42 93.30 22.59 Q94.23 25.77 95.87 27.93 Q97.51 30.09 100.46 31.40 Q103.42 32.72 106.82 34.27 Q110.22 35.81 112.57 38.30 Q114.91 40.78 115.64 43.96 Q116.36 47.14 116.16 50.41 Q115.96 53.69 115.59 56.85Z" fill="url(#wxdn)" stroke="#4A160F" stroke-width=".9"></path><path d="M115.59 56.85 Q115.21 60.00 114.57 63.04 Q113.92 66.08 112.64 68.90 Q111.35 71.72 109.77 74.29 Q108.19 76.86 107.09 79.50 Q105.99 82.15 105.44 85.18 Q104.89 88.21 103.98 91.28 Q103.07 94.35 101.04 96.68 Q99.01 99.01 96.20 100.44 Q93.39 101.87 90.71 103.24 Q88.03 104.61 85.76 106.70 Q83.50 108.79 81.11 111.16 Q78.73 113.52 75.78 114.87 Q72.83 116.23 69.55 115.97 Q66.28 115.71 63.14 114.55 Q60.00 113.40 57.11 112.37 Q54.22 111.34 51.42 110.58 Q48.63 109.81 45.92 108.89 Q43.22 107.96 40.58 106.89 Q37.93 105.82 35.00 105.13 Q32.07 104.45 28.55 104.15 Q25.03 103.86 21.45 103.00 Q17.86 102.14 15.47 99.78 Q13.07 97.42 12.52 93.80 Q11.97 90.18 12.44 86.43 Q12.92 82.67 12.95 79.56 Q12.97 76.45 12.02 73.81 Q11.07 71.17 9.86 68.48 Q8.64 65.79 7.93 62.89 Q7.21 60.00 6.91 56.99 Q6.60 53.98 6.33 50.84 Q6.06 47.69 6.15 44.44 Q6.25 41.19 7.47 38.24 Q8.68 35.29 11.06 33.02 Q13.44 30.75 16.04 28.88 Q18.63 27.01 20.64 24.83 Q22.65 22.65 24.35 20.04 Q26.05 17.43 28.31 15.30 Q30.57 13.16 33.60 12.32 Q36.64 11.48 39.85 11.53 Q43.06 11.58 45.93 11.26 Q48.80 10.93 51.49 9.66 Q54.18 8.38 57.09 6.89 Q60.00 5.40 63.15 4.71 Q66.31 4.02 69.49 4.27 Q72.66 4.52 75.77 5.27 Q78.89 6.02 81.84 7.27 Q84.79 8.52 87.16 10.76 Q89.53 13.00 90.95 16.21 Q92.36 19.42 93.30 22.59 Q94.23 25.77 95.87 27.93 Q97.51 30.09 100.46 31.40 Q103.42 32.72 106.82 34.27 Q110.22 35.81 112.57 38.30 Q114.91 40.78 115.64 43.96 Q116.36 47.14 116.16 50.41 Q115.96 53.69 115.59 56.85Z" fill="url(#shdn)"></path><circle cx="60" cy="60" r="41.5" fill="url(#dkdn)" fill-opacity=".55"></circle><circle cx="60" cy="60" r="42.3" fill="none" stroke="#2A0B07" stroke-opacity=".45" stroke-width="1.2" transform="translate(-.5 -.6)"></circle><circle cx="60" cy="60" r="42.3" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.2" transform="translate(.6 .8)"></circle><g transform="translate(0.7 0.9)" fill="#2A0B07" stroke="#2A0B07" opacity=".7"><circle cx="60" cy="60" r="41" fill="none" stroke-width="1.3"></circle><circle cx="60" cy="60" r="25.5" fill="none" stroke-width=".9"></circle><text font-family="Cinzel, serif" font-size="8.6" font-weight="700" stroke="none"><textPath href="#rpdn" startOffset="0" textLength="198" lengthAdjust="spacing">SIGILLUM · DANE · INNES · </textPath></text></g><g fill="#F3E3DA" stroke="#F3E3DA" opacity=".9"><circle cx="60" cy="60" r="41" fill="none" stroke-width="1.3"></circle><circle cx="60" cy="60" r="25.5" fill="none" stroke-width=".9"></circle><text font-family="Cinzel, serif" font-size="8.6" font-weight="700" stroke="none"><textPath href="#rpdn" startOffset="0" textLength="198" lengthAdjust="spacing">SIGILLUM · DANE · INNES · </textPath></text></g><g transform="translate(0.7 0.9)" fill="#2A0B07" stroke="#2A0B07" opacity=".7"><text x="60" y="71" text-anchor="middle" font-family="Cinzel, serif" font-size="32" font-weight="700" stroke="none">C</text><path d="M60 38.5 Q60 41.5 63 41.5 Q60 41.5 60 44.5 Q60 41.5 57 41.5 Q60 41.5 60 38.5Z" stroke="none"></path><path d="M60 76.4 Q60 79 62.6 79 Q60 79 60 81.6 Q60 79 57.4 79 Q60 79 60 76.4Z" stroke="none"></path></g><g fill="#F3E3DA" stroke="#F3E3DA" opacity=".9"><text x="60" y="71" text-anchor="middle" font-family="Cinzel, serif" font-size="32" font-weight="700" stroke="none">C</text><path d="M60 38.5 Q60 41.5 63 41.5 Q60 41.5 60 44.5 Q60 41.5 57 41.5 Q60 41.5 60 38.5Z" stroke="none"></path><path d="M60 76.4 Q60 79 62.6 79 Q60 79 60 81.6 Q60 79 57.4 79 Q60 79 60 76.4Z" stroke="none"></path></g></svg></span>
+</div>
+
+<nav class="pager" aria-label="이전·다음 항목"><a href="#talk">← <i>05</i> 대화 스타일</a><a class="nx" href="#family"><i>07</i> 가족사항 →</a></nav>
+</section>
+<section class="panel" id="p-family" hidden>
+<!-- ============ 가족 공통 ============ -->
+<style>
+.fam-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:6px;font-size:19px}
+.fam-top .lb{font-family:var(--hand);font-size:22px;margin-right:4px}
+.chip{border:1.4px solid var(--ink);border-radius:999px;padding:2px 14px;font-size:18px;text-decoration:none}
+.chip.on{background:var(--ink);color:var(--paper)}
+.person{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.pp{margin:0}
+.pp .ph{border:1.4px solid var(--ink);padding:7px;background:#fff}
+.pp img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
+.pp figcaption{text-align:center;margin-top:12px;font-family:var(--hand);font-size:26px;line-height:1}
+.pp figcaption em{font-family:var(--en);font-size:15px;letter-spacing:.2em;color:var(--sub);margin-left:8px;vertical-align:middle}
+.pname{font-family:var(--hand);font-size:clamp(37px,4.8vw,48px);line-height:1}
+.pname em{font-family:var(--en);font-size:16px;letter-spacing:.22em;color:var(--sub);margin-left:10px;vertical-align:middle}
+.pmeta{margin:8px 0 18px;font-size:20px;color:var(--sub);padding-bottom:16px;border-bottom:1.4px solid var(--ink)}
+.rows{margin:0}
+.rows div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rows div:last-child{border-bottom:0}
+.rows dt{font-size:19px;color:var(--sub);padding-top:4px}
+.rows dd{margin:0;font-family:var(--hand);font-size:23px;line-height:1.35}
+.rows .hl dd{color:var(--star)}
+.next{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:60px 0 10px}
+.next a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 20px 6px 6px;border:1.4px solid var(--ink);border-radius:999px;text-decoration:none;font-size:19px}
+.next a:hover{background:rgba(38,41,43,.07)}
+.next img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1.4px solid var(--ink)}
+@media(max-width:760px){.person{grid-template-columns:minmax(0,1fr);gap:24px}.pp{max-width:440px;margin:0 auto;width:100%}.rows div{grid-template-columns:minmax(0,1fr);gap:2px;padding:13px 0}.rows dt{padding:0;font-size:17px}.rows dd{font-size:22px}}
+</style>
+
+<style>
+a.chip{text-decoration:none;cursor:pointer;min-height:36px;display:inline-flex;align-items:center}a.chip:hover{background:var(--ink);color:var(--paper)}.fam-top .chip{background:#2E5E8C;border-color:#2E5E8C;color:#F5F2EB;box-shadow:0 3px 8px rgba(46,94,140,.25);transition:background .2s,transform .2s}.fam-top .chip:hover{background:#244B71;border-color:#244B71;color:#F5F2EB;transform:translateY(1px)}a.chip:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+.fam{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start;margin-top:22px;padding:20px 24px}
+.fam figure{margin:0}
+.fam .zph{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit}
+.fam .zph img{display:block;transition:filter .15s}
+.fam .zph:hover img{filter:brightness(1.04)}
+.fam .zph:focus-visible{outline:3px solid var(--star);outline-offset:3px}
+.fam .zph .zi{position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(38,41,43,.78);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.fam .zph .zi::before{content:"";position:absolute;left:6px;top:6px;width:9px;height:9px;border:1.8px solid #F5F2EB;border-radius:50%}
+.fam .zph .zi::after{content:"";position:absolute;left:16px;top:15px;width:6px;height:1.8px;background:#F5F2EB;transform:rotate(45deg);transform-origin:0 50%}
+.zoom.por img{width:auto;height:auto;max-width:calc(100vw - 24px);max-height:calc(100vh - 84px)}
+.fam figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1.3px solid var(--ink);padding:5px;background:#fff}
+.fam figcaption{text-align:center;margin-top:6px;font-size:15px;color:var(--sub)}
+.fam .pname{font-size:44px}
+.fam .pmeta{margin:6px 0 10px;padding-bottom:10px}
+.fam .rows div{padding:10px 0}
+@media(max-width:600px){.fam{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:16px 14px}.fam .pname{font-size:36px}.fam .pname em{display:block;margin:4px 0 0;font-size:11px}.fam figcaption{font-size:13px}}
+</style><div class="sec"><span class="no">07</span><h2>가족사항</h2><em>FAMILY</em></div>
+<div class="fam-top"><span class="lb">이니스 후작가</span><a class="chip" href="#kassel">장남 카셀 ↓</a><a class="chip" href="#rowan">차남 로완 ↓</a></div>
+<article class="box fam" id="b-kassel"><figure><button type="button" class="zph" data-zoom="카셀 이니스" data-por="1" data-full="img/kassel-full.jpg" aria-label="카셀 이니스 사진 크게 보기"><img src="img/kassel2.jpg" alt="카셀 이니스" style="object-position:50% 3%"><span class="zi" aria-hidden="true"></span></button><figcaption>장남</figcaption></figure><div><h3 class="pname">카셀 이니스<em>KASSEL INNES</em></h3>
+   <p class="pmeta">29세 · 장남 · 정통 후계자</p>
+   <dl class="rows">
+    <div><dt>외형</dt><dd>혈색이 도는 선이 부드러운 단정한 인상 · 따뜻한 눈매, 머리색: 플래티넘 블론드, 눈색: 블루</dd></div>
+    <div><dt>성격</dt><dd>온화하고 모난 데 없는 성정. 권위 의식이 옅고 누구에게나 예의 바르며 다정함</dd></div>
+    <div><dt>역량</dt><dd>평범한 두뇌의 성실한 실무형. 수싸움·권모술수엔 서툴지만 부지런하고 꼼꼼하며, 가신들의 의견을 경청함. 아버지를 도와 영지와 가문을 무난하고 안정적으로 이끎</dd></div>
+    <div><dt>평판</dt><dd>가문 안에서도 사교계에서도 ‘사람 좋고 믿음직한 차기 후작’</dd></div>
+    <div class="hl"><dt>데인과의 관계</dt><dd>데인을 진심으로 자랑스러워하고 아낌. 자유롭게 사는 것을 존중하며, 가끔 안부나 계절 인사를 적은 편지를 보냄</dd></div>
+    <div><dt>약혼녀와의 관계</dt><dd>정략결혼일지라도 진지하게 생각함</dd></div>
+   </dl></div></article>
+<article class="box fam" id="b-rowan"><figure><button type="button" class="zph" data-zoom="로완 이니스" data-por="1" aria-label="로완 이니스 사진 크게 보기"><img src="img/rowan.jpg" alt="로완 이니스" style="object-position:50% 14%"><span class="zi" aria-hidden="true"></span></button><figcaption>차남</figcaption></figure><div><h3 class="pname">로완 이니스<em>ROWAN INNES</em></h3>
+   <p class="pmeta">27세 · 차남</p>
+   <dl class="rows">
+    <div><dt>외형</dt><dd>잿빛 머리 · 회색 눈 · 창백한 피부</dd></div>
+    <div><dt>역할</dt><dd>카셀에게 부족한 냉철한 정치 감각과 재정 실무를 도맡아 그 빈틈을 조용히 메움</dd></div>
+    <div><dt>성격</dt><dd>작위를 받지 못해도 불평 없이 가문의 존속을 최우선으로 두고 묵묵히 카셀을 보조함. 눈치 빠르고 어른스러움</dd></div>
+    <div class="hl"><dt>데인과의 관계</dt><dd>기본적으로 무관심. 데인을 철이 없다고 생각함. 존재 자체만으로 데인의 무책임함과 뒤틀린 자존심을 가장 뼈아프게 건드림</dd></div>
+   </dl></div></article>
+
+<nav class="pager" aria-label="이전·다음 항목"><a href="#rep">← <i>06</i> 교내 평판</a><a class="nx" href="#report"><i>08</i> 관찰 소견 →</a></nav>
+</section>
+<section class="panel" id="p-report" hidden>
+<style>
+.rfile{position:relative;padding:18px 28px 30px;border-radius:14px;background:linear-gradient(160deg,#4F86C3 0%,#3C71AA 48%,#30609A 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 0 rgba(0,0,0,.12),0 14px 28px rgba(28,52,84,.26),0 2px 4px rgba(28,52,84,.2)}
+.rclip{position:absolute;left:50%;top:8px;width:320px;height:70px;transform:translateX(-50%);z-index:3;filter:drop-shadow(0 5px 4px rgba(0,0,0,.32)) drop-shadow(0 1px 1px rgba(0,0,0,.25));pointer-events:none}
+.rclip svg{display:block;width:100%;height:100%}
+.rstack{position:relative;isolation:isolate}
+.rstack .sh{position:absolute;inset:0;background:#FFFEFA;border:1px solid rgba(38,41,43,.2);border-radius:3px;z-index:-1;box-shadow:0 1px 3px rgba(20,40,70,.18)}
+.rstack .s1{transform:translate(-4px,3px)}.rstack .s2{transform:translate(5px,5px)}.rstack .s3{transform:translate(-8px,7px)}.rstack .s4{transform:translate(9px,9px)}.rstack .s5{transform:translate(-1px,12px)}
+.rpocket{position:absolute;left:0;right:0;bottom:0;height:132px;z-index:2;border-radius:10px 10px 14px 14px;background:linear-gradient(180deg,#548DCA 0%,#4278B3 22%,#33669F 100%);box-shadow:0 -5px 12px rgba(20,40,70,.25),inset 0 1px 0 rgba(255,255,255,.45);pointer-events:none}
+.rpocket::after{content:"";position:absolute;left:14px;right:14px;top:16px;height:1px;background:rgba(255,255,255,.25);box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.rpt{position:relative;background:#FFFEFA;border:1px solid rgba(38,41,43,.22);border-radius:4px;box-shadow:0 1px 2px rgba(38,41,43,.12);padding:64px 46px 150px}
+.rpt .dhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.rpt .dorg b{display:block;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:16px;letter-spacing:.1em;color:var(--ink)}
+.rpt .dorg em{display:block;margin-top:5px;font-style:normal;font-family:var(--en);font-size:10px;letter-spacing:.28em;color:var(--sub)}
+.appr{flex:none;border-collapse:collapse;font-size:13px;line-height:1.2;text-align:center;color:var(--ink)}
+.appr th,.appr td{border:1px solid rgba(38,41,43,.55);padding:0}
+.appr th{font-weight:400;width:62px;height:24px;background:rgba(38,41,43,.05)}
+.appr th.ax{width:24px;height:auto;padding:4px 0}
+.appr td{height:56px}
+.appr th.c1{width:124px}
+.appr .sg{display:inline-block;width:100px;height:42px;vertical-align:middle;transform:rotate(-4deg)}.appr .sg svg,.rpt .dsign .sgi svg{display:block;width:100%;height:100%}
+.appr td.sl{background:linear-gradient(to top right,transparent calc(50% - .7px),rgba(38,41,43,.45) calc(50% - .7px) calc(50% + .7px),transparent calc(50% + .7px))}
+.rpt .dtitle{margin:24px 0 0;text-align:center;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:38px;line-height:1.2;letter-spacing:.5em;text-indent:.5em;color:var(--ink)}
+.rpt .den{margin:8px 0 0;text-align:center;font-family:var(--en);font-size:11px;letter-spacing:.32em;color:var(--sub)}
+.dmeta{width:100%;margin-top:24px;border-collapse:collapse;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);font-size:18px}
+.dmeta th,.dmeta td{padding:9px 14px;text-align:left;border-bottom:1px solid rgba(38,41,43,.22)}
+.dmeta tr:last-child th,.dmeta tr:last-child td{border-bottom:0}
+.dmeta th{width:92px;font-weight:400;color:var(--sub);background:rgba(38,41,43,.045);white-space:nowrap;border-right:1px solid rgba(38,41,43,.16)}
+.dmeta td+th{border-left:1px solid rgba(38,41,43,.16)}
+.dmeta td.no{font-family:var(--en);font-size:14px;letter-spacing:.12em;color:var(--red)}
+.dbody{list-style:none;margin:30px 0 0;padding:0}
+.dbody>li+li{margin-top:24px}
+.dbody h4{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;font-weight:400;font-size:25px;color:var(--ink)}
+.dbody h4 i{font-style:normal}
+.dbody h4 i.hm{position:relative;top:-.12em;font-size:.5em;color:#2E5E8C}
+.dbody h4 em{margin-left:6px;font-style:normal;font-family:var(--en);font-size:11px;letter-spacing:.22em;color:var(--sub)}
+.rpt .ga{list-style:none;margin:0;padding:0 0 0 24px}
+.rpt .ga li{position:relative;padding-left:26px;margin:6px 0;font-size:20px;line-height:1.7;color:#2F3336;word-break:keep-all}
+.rpt .ga li>i{position:absolute;left:0;top:0;font-style:normal;color:var(--ink)}
+.rpt .hl{background:linear-gradient(transparent 62%,rgba(181,65,44,.22) 62% 92%,transparent 92%);color:var(--ink)}
+.rpt .qt{margin:10px 0 10px 58px;padding:14px 18px;border-left:3px solid var(--red);background:rgba(181,65,44,.05);font-size:23px;line-height:1.6;color:var(--red);word-break:keep-all}
+.rpt .dfoot{margin-top:42px;padding-top:24px;border-top:1px solid rgba(38,41,43,.28);text-align:center}
+.rpt .ddate{display:block;font-size:18px;color:var(--sub)}
+.rpt .dsign{margin:14px 0 0;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:20px;letter-spacing:.04em;color:var(--ink)}
+.rpt .sgw{position:relative;display:inline-block;margin-left:4px}.rpt .dsign .sgi{position:absolute;left:-6px;top:50%;width:118px;height:50px;transform:translate(0,-56%) rotate(-4deg);pointer-events:none}
+@media(max-width:600px){
+.rfile{padding:12px 12px 18px;border-radius:12px}.rclip{width:222px;height:48.5px;top:5px}.rpocket{height:86px;border-radius:8px 8px 12px 12px}.rpocket::after{top:12px}.rstack .s1{transform:translate(-3px,2px)}.rstack .s2{transform:translate(3px,4px)}.rstack .s3{transform:translate(-5px,6px)}.rstack .s4{transform:translate(6px,8px)}
+
+.rpt{padding:52px 16px 100px 20px}
+.rpt .dhead{flex-direction:column;align-items:stretch;gap:12px}
+.appr{align-self:flex-end;font-size:12px}.appr th{width:52px;height:22px}.appr th.ax{width:20px}.appr td{height:48px}.rpt .dtitle{margin-top:18px;font-size:28px;letter-spacing:.35em;text-indent:.35em}
+.dmeta{font-size:16px}
+.dmeta tr{display:grid;grid-template-columns:78px minmax(0,1fr)}
+.dmeta th,.dmeta td{display:block;padding:8px 10px;border-left:0!important}
+.dmeta th{width:auto}
+.dbody h4{font-size:21px}.dbody h4 em{display:none}
+.rpt .ga{padding-left:4px}
+.rpt .ga li{padding-left:22px;font-size:18px;margin:5px 0}
+.rpt .qt{margin-left:0;font-size:20px;padding:12px 14px}
+.rpt .dsign{font-size:17px}.rpt .dsign .sgi{width:98px;height:41px}.appr th.c1{width:110px}.appr .sg{width:88px;height:37px}
+}
+</style>
+<div class="sec"><span class="no">08</span><h2>관찰 소견</h2><em>FINDINGS</em></div>
+<div class="rfile"><span class="rclip" aria-hidden="true"><svg viewBox="0 0 320 70"><defs><linearGradient id="kwB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F8F9"/><stop offset=".3" stop-color="#C8CDD2"/><stop offset=".55" stop-color="#EEF0F2"/><stop offset=".8" stop-color="#9EA5AC"/><stop offset="1" stop-color="#C4C9CE"/></linearGradient><linearGradient id="kwC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B3E42"/><stop offset=".4" stop-color="#1D1F22"/><stop offset="1" stop-color="#0F1012"/></linearGradient></defs><path d="M20 12 V57 H116 C132 57 140 63 160 63 C180 63 188 57 204 57 H300 V12" fill="none" stroke="#6A727A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 12 V57 H116 C132 57 140 63 160 63 C180 63 188 57 204 57 H300 V12" fill="none" stroke="#EEF1F3" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" transform="translate(-.5 -.6)"/><rect x="10" y="4" width="300" height="13" rx="3" fill="url(#kwB)" stroke="#6B737B" stroke-width=".8"/><path d="M14 8.6 H306 M14 12.6 H306" stroke="#8B939B" stroke-width=".8"/><path d="M14 9.5 H306 M14 13.5 H306" stroke="#FFFFFF" stroke-width=".6" opacity=".85"/><path d="M13 5.4 H307" stroke="#fff" stroke-width=".8"/><path d="M14 45 Q14 42 17 42 H22 Q25 42 25 45 V53 H40 Q43 53 43 56 V60 Q43 63 40 63 H17 Q14 63 14 60 Z" fill="url(#kwC)" stroke="#060607" stroke-width=".8"/><path d="M14 45 Q14 42 17 42 H22 Q25 42 25 45 V53 H40 Q43 53 43 56 V60 Q43 63 40 63 H17 Q14 63 14 60 Z" fill="url(#kwC)" stroke="#060607" stroke-width=".8" transform="translate(320 0) scale(-1 1)"/><path d="M17 43.6 H22 M27 54.6 H40" stroke="#80858B" stroke-width=".8" stroke-linecap="round" opacity=".8"/><path d="M17 43.6 H22 M27 54.6 H40" stroke="#80858B" stroke-width=".8" stroke-linecap="round" opacity=".8" transform="translate(320 0) scale(-1 1)"/></svg></span><div class="rstack"><i class="sh s1"></i><i class="sh s2"></i><i class="sh s3"></i><i class="sh s4"></i><i class="sh s5"></i><article class="rpt">
+ <div class="dhead">
+  <div class="dorg"><b>제작자 관찰 기록</b><em>CREATOR’S OBSERVATION RECORD</em></div>
+  <table class="appr" aria-label="결재란"><tbody><tr><th class="ax" rowspan="2">결<br>재</th><th class="c1">관찰자</th></tr><tr><td><span class="sg"><svg viewBox="0 0 120 50" role="img" aria-label="wkrwk 서명"><g fill="none" stroke="#1F2E4A" stroke-linecap="round" stroke-linejoin="round"><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width="1.9"/><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width=".9" transform="translate(.7 -.5)" stroke-opacity=".7"/><path d="M94 9 L97 7.5" stroke-width="1.3"/></g></svg></span></td></tr></tbody></table>
+ </div>
+ <h3 class="dtitle">관찰보고서</h3>
+ <p class="den">OBSERVATION REPORT</p>
+ <table class="dmeta"><tbody>
+  <tr><th>문서 번호</th><td class="no">ELY-PR-0026-B</td><th>작성 일자</th><td>아르테아력 527. 12. 19.</td></tr>
+  <tr><th>관찰 대상</th><td>데인 이니스</td><th>소속·직위</th><td>엘리시스 마법 아카데미 · 교수</td></tr>
+  <tr><th>제목</th><td colspan="3">성장 배경 및 인격 형성</td></tr>
+ </tbody></table>
+ <ol class="dbody">
+  <li><h4><i class="hm" aria-hidden="true">■</i>성장 환경<em>UPBRINGING</em></h4><ol class="ga"><li><i>1.</i>화목하고 유복한 명문가의 막내. 부족함 없이 사랑받으며 자람.</li><li><i>2.</i>위기도 없고, 다들 선량하고, 모든 게 예측 가능한 평화로운 집안.</li><li><i>3.</i>지능과 자극 역치가 높은 대상에게 이 환경은 지루했음.</li></ol></li><li><h4><i class="hm" aria-hidden="true">■</i>성장기<em>FORMATIVE YEARS</em></h4><ol class="ga"><li><i>1.</i>어릴 적부터 제멋대로 굴어도 “막내니까”로 넘어감.</li><li><i>2.</i>사고를 쳐도 다들 눈감아 줬고, 뒷수습은 집안이 조용히 처리해 줌.</li><li><i>3.</i>그 결과 ‘선을 넘으면 위험해진다’는 공포와 죄책감, 그 회로 자체가 애초에 형성되지 않은 채 어른이 됨.</li><li><i>4.</i><span class="hl">윤리적 브레이크의 미발달</span>.</li></ol></li><li><h4><i class="hm" aria-hidden="true">■</i>작위 계승<em>SUCCESSION</em></h4><ol class="ga"><li><i>1.</i>역량도 욕심도 충분했으나, 작위 계승은 <span class="hl">출생 순서</span>에 가로막힘.</li><li><i>2.</i>미워할 명분조차 주지 않는 선량한 형들.</li><li><i>3.</i>형들의 그늘에 남아 가문에 미련을 두기 싫어 택한 길이 아카데미 교수직.</li></ol></li><li><h4><i class="hm" aria-hidden="true">■</i>현재 상태<em>CURRENT STATE</em></h4><ol class="ga"><li><i>1.</i>서늘하고 이기적인 기질 위에 귀족식 예절이라는 세련된 껍데기만 예쁘게 덧씌워진 채로 성장함.</li><li><i>2.</i>겉으로는 가문 일에 관심 없는 척 무심하게 굴지만, 서열과 입지 앞에서만큼은 유독 날이 서는 <span class="hl">뒤틀린 자존심</span>.</li><li><i>3.</i>애초에 제 몫이 되지 못한 반듯한 명분과 서약에 슬쩍 금을 내 보고 싶어 하는 저열한 욕구.</li></ol></li><li><h4><i class="hm" aria-hidden="true">■</i>관찰자 소견<em>REMARKS</em></h4><ol class="ga"><li><i>1.</i>대상의 무책임함과 방종은 거창한 악의에서 나온 것도, 불행한 과거가 남긴 상처도 아님.</li><li><i>2.</i><span class="hl">곱게 자란 막내의 오만</span>과 <span class="hl">정당하게 밀려난 천재의 박탈감</span>, <span class="hl">타고난 기질</span>이 맞물린 결과로 판단함.</li><li><i>3.</i>그 밑바닥에는 다음과 같은 무의식적인 믿음이 깔려 있음.</li></ol><p class="qt">“다들 사소한 일탈에 대단한 죄책감이라도 얹어두는 모양인데, 잠깐 내키는 대로 움직였다고 내 인생이 망가질 리는 없어.”</p><ol class="ga"><li><i>4.</i>지속적인 관찰이 필요함.</li></ol></li>
+ </ol>
+ <footer class="dfoot"><span class="ddate">아르테아력 527년 12월 19일</span><p class="dsign">관찰자 작자 본인 wkrwk <span class="sgw">(서명)<i class="sgi"><svg viewBox="0 0 120 50" role="img" aria-label="wkrwk 서명"><g fill="none" stroke="#1F2E4A" stroke-linecap="round" stroke-linejoin="round"><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width="1.9"/><path d="M5 35 L10 15 L13 33 L19 8 L21 29 C23 37,27 30,30 21 C33 12,37 3,35 9 C33 17,29 34,32 31 C35 27,39 22,41 25 C43 29,45 27,47 24 C49 21,51 26,53 25 C55 24,57 20,59 24 C61 28,63 24,66 22 C70 20,75 6,73 11 C71 17,67 31,71 29 C77 25,84 25,90 27 C98 30,105 24,109 17 C113 10,108 8,101 15 C92 24,68 35,24 41" stroke-width=".9" transform="translate(.7 -.5)" stroke-opacity=".7"/><path d="M94 9 L97 7.5" stroke-width="1.3"/></g></svg></i></span></p></footer>
+</article></div><span class="rpocket" aria-hidden="true"></span></div>
+<nav class="pager" aria-label="이전·다음 항목"><a href="#family">← <i>07</i> 가족사항</a><a class="nx" href="#top">처음으로 ↑</a></nav>
+</section>
+</main>
+<style>
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:40px;padding-top:16px;border-top:1.5px solid var(--ink);font-size:16px;color:var(--sub)}
+.foot .e{font-family:var(--en);letter-spacing:.2em;font-size:13px}
+.foot b{font-weight:400;color:var(--ink);font-family:var(--hand);font-size:19px}
+</style>
+<footer class="foot"><span class="e">ELYSIS ACADEMY OF MAGIC · <span style="white-space:nowrap">ELY-PR-0026</span></span><span>작품명 <b>방종 放縱</b></span></footer>
+</div>
+</div>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="크게 보기"><span class="t" id="zoom-t"></span><button type="button" class="x" id="zoom-x" aria-label="닫기">×</button><div class="sc"><img id="zoom-img" alt=""></div></div>
+<script data-own>
+{
+const ids=['features','mana','work','life','talk','rep','family','report'];
+const side=document.getElementById('side');
+const panels=document.getElementById('panels');
+const root=document.documentElement;
+const smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mobile=()=>matchMedia('(max-width:900px)').matches;
+const setH=()=>root.style.setProperty('--hh',(mobile()?side.offsetHeight:0)+'px');
+const go=el=>{const off=mobile()?side.offsetHeight+8:16;const y=el.getBoundingClientRect().top+scrollY-off;if(Math.abs(scrollY-y)>4)scrollTo({top:Math.max(0,y),behavior:smooth?'smooth':'auto'})};
+const route=jump=>{
+ let h=location.hash.slice(1),b=null;
+ if(h==='kassel'||h==='rowan'){b=h;h='family'}
+ if(!ids.includes(h))h='cover';
+ for(const p of panels.querySelectorAll('.panel'))p.hidden=p.id!=='p-'+h;
+ for(const a of document.querySelectorAll('.menu a')){if(a.dataset.p===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ const t=document.querySelector('.menu a[aria-current] b');
+ document.title=(t?t.textContent+' · ':'')+'데인 이니스 관찰 일지';
+ if(jump)go(b?document.getElementById('b-'+b):h==='cover'?document.body:panels);
+};
+setH();addEventListener('resize',setH);
+addEventListener('hashchange',()=>route(true));
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');
+ if(!a)return;
+ if(document.body.classList.contains('editing')&&a.closest('[contenteditable="true"]')){e.preventDefault();return}
+ const want=a.getAttribute('href').slice(1);
+ if(want==='top'){e.preventDefault();history.pushState(null,'',location.pathname+location.search);route(true);return}
+ if(want===location.hash.slice(1)){e.preventDefault();route(true)}
+});
+addEventListener('popstate',()=>route(false));
+const zoom=document.getElementById('zoom'),zimg=document.getElementById('zoom-img'),zt=document.getElementById('zoom-t'),zx=document.getElementById('zoom-x');
+let zfrom=null;
+const zclose=()=>{zoom.hidden=true;zimg.removeAttribute('src');if(zfrom)zfrom.focus()};
+document.addEventListener('click',e=>{
+ if(document.body.classList.contains('editing'))return;
+ const b=e.target.closest('[data-zoom]');
+ if(b){zfrom=b;zimg.src=b.dataset.full||b.querySelector('img').src;zimg.alt=b.dataset.zoom;zt.textContent=b.dataset.zoom;zoom.classList.toggle('big',!!b.dataset.big);zoom.classList.toggle('por',!!b.dataset.por);zoom.hidden=false;zx.focus();return}
+ if(!zoom.hidden&&(e.target===zoom||e.target===zx||e.target.classList.contains('sc')))zclose();
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!zoom.hidden)zclose()});
+try{history.scrollRestoration='manual'}catch(e){}
+if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+route(false);
+scrollTo(0,0);
+}
+</script>
+<style data-edit-ui>
+.ed-open{position:fixed;right:16px;bottom:16px;z-index:70;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 16px;border:1.3px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:17px;cursor:pointer;box-shadow:0 4px 14px rgba(38,41,43,.18)}
+.ed-open:hover{background:#ECE6DA}
+.ed-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:71;width:min(760px,calc(100vw - 24px));display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 14px;border-radius:14px;background:#26292B;color:#F5F2EB;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:16px}
+.ed-bar[hidden],.ed-open[hidden]{display:none}
+.ed-bar .ed-t{flex:1 1 260px;line-height:1.45}
+.ed-bar .ed-t b{font-weight:400;color:#F2C9BE}
+.ed-bar .ed-t small{display:block;font-size:14px;color:#BDB6A8}
+.ed-bar button{min-height:44px;padding:4px 14px;border-radius:999px;border:1.3px solid #F5F2EB;background:none;color:#F5F2EB;font:inherit;font-size:16px;cursor:pointer}
+.ed-bar button.ed-main{background:#F5F2EB;color:#26292B}
+.ed-bar button:disabled{opacity:.5;cursor:wait}
+.ed-bar button:focus-visible,.ed-open:focus-visible{outline:3px solid #9FD0D8;outline-offset:2px}
+.ed-msg{flex-basis:100%;font-size:14px;color:#F2C9BE;min-height:0}
+.ed-msg:empty{display:none}
+body.editing{padding-bottom:150px}
+body.editing #top,body.editing #panels .panel,body.editing .foot{outline:2px dashed rgba(46,94,140,.45);outline-offset:6px;caret-color:#B5412C}
+body.editing [contenteditable="true"]:focus{outline-color:#2E5E8C}
+body.editing [contenteditable="false"]{cursor:default}
+@media(max-width:600px){.ed-bar{bottom:8px;padding:10px 12px}.ed-bar .ed-t small{display:none}.ed-bar button{flex:1 1 auto;padding:4px 10px;font-size:15px}.ed-open{right:10px;bottom:10px}}
+</style>
+<button type="button" class="ed-open" id="ed-open" data-edit-ui hidden>✎ 글자 고치기</button>
+<div class="ed-bar" id="ed-bar" data-edit-ui hidden role="region" aria-label="편집 도구">
+ <p class="ed-t"><b>편집 중</b> · 글자를 눌러서 바로 고치세요.<small>새로고침하면 고친 내용이 사라져요. 다 고쳤으면 ZIP을 받아 두세요.</small></p>
+ <button type="button" class="ed-main" id="ed-zip">업로드용 ZIP 받기</button>
+ <button type="button" id="ed-html">HTML만 받기</button>
+ <button type="button" id="ed-done">편집 끝내기</button>
+ <p class="ed-msg" id="ed-msg" aria-live="polite"></p>
+</div>
+<script data-edit-ui data-own>
+{
+const $=i=>document.getElementById(i);
+const openBtn=$('ed-open'),bar=$('ed-bar'),msg=$('ed-msg');
+const isClaude=()=>!!(window.claude&&typeof window.claude.use==='function');
+const regions=()=>[document.getElementById('sid'),document.getElementById('top'),...document.querySelectorAll('#panels .panel'),document.querySelector('.foot')].filter(Boolean);
+const LOCK='button,figure img,img,svg,.pager,[data-zoom],.zph,.ith,.wimg,.wn-ic';
+let editing=false,dirty=false,pristine=null;
+const say=t=>{msg.textContent=t};
+
+const getPristine=async()=>{
+ if(pristine)return pristine;
+ try{
+  const r=await fetch(location.href.split('#')[0],{cache:'no-store'});
+  if(r.ok){const t=await r.text();if(/<html/i.test(t)&&t.includes('id="panels"'))pristine=t}
+ }catch(e){}
+ return pristine;
+};
+
+const start=()=>{
+ editing=true;document.body.classList.add('editing');
+ for(const r of regions()){
+  r.setAttribute('contenteditable','true');r.spellcheck=false;
+  for(const el of r.querySelectorAll(LOCK))el.setAttribute('contenteditable','false');
+ }
+ openBtn.hidden=true;bar.hidden=false;say('');
+ getPristine();
+};
+const stop=()=>{
+ editing=false;document.body.classList.remove('editing');
+ for(const el of document.querySelectorAll('[contenteditable]'))el.removeAttribute('contenteditable');
+ bar.hidden=true;openBtn.hidden=false;
+};
+
+document.addEventListener('input',e=>{if(editing&&e.target.closest&&e.target.closest('[contenteditable="true"]'))dirty=true},true);
+document.addEventListener('paste',e=>{
+ if(!editing||!e.target.closest||!e.target.closest('[contenteditable="true"]'))return;
+ const t=e.clipboardData&&e.clipboardData.getData('text/plain');
+ if(t==null)return;
+ e.preventDefault();document.execCommand('insertText',false,t);
+});
+document.addEventListener('drop',e=>{if(editing)e.preventDefault()},true);
+
+const cleanRegion=el=>{
+ const c=el.cloneNode(true);
+ c.removeAttribute('contenteditable');c.removeAttribute('spellcheck');
+ for(const x of c.querySelectorAll('[contenteditable]'))x.removeAttribute('contenteditable');
+ for(const x of c.querySelectorAll('[data-edit-ui]'))x.remove();
+ return c;
+};
+
+const buildHTML=async()=>{
+ const src=await getPristine();
+ if(src){
+  const doc=new DOMParser().parseFromString(src,'text/html');
+  for(const id of ['top','sid']){const live=document.getElementById(id),dt=doc.getElementById(id);if(live&&dt)dt.innerHTML=cleanRegion(live).innerHTML}
+  for(const p of document.querySelectorAll('#panels .panel')){
+   const d=doc.getElementById(p.id);if(d)d.innerHTML=cleanRegion(p).innerHTML;
+  }
+  const lf=document.querySelector('.foot'),df=doc.querySelector('.foot');
+  if(lf&&df)df.innerHTML=cleanRegion(lf).innerHTML;
+  for(const x of doc.querySelectorAll('script:not([data-own])'))x.remove();
+  return '<!DOCTYPE html>\n'+doc.documentElement.outerHTML;
+ }
+ const c=document.documentElement.cloneNode(true);
+ for(const x of c.querySelectorAll('[contenteditable]'))x.removeAttribute('contenteditable');
+ c.querySelector('body').classList.remove('editing');
+ for(const p of c.querySelectorAll('#panels .panel')){if(p.id==='p-cover')p.removeAttribute('hidden');else p.setAttribute('hidden','')}
+ for(const a of c.querySelectorAll('.menu a[aria-current]'))a.removeAttribute('aria-current');
+ const z=c.querySelector('#zoom');if(z)z.setAttribute('hidden','');
+ const zi=c.querySelector('#zoom-img');if(zi)zi.removeAttribute('src');
+ c.style.removeProperty('--hh');if(!c.getAttribute('style'))c.removeAttribute('style');
+ const ti=c.querySelector('title');if(ti)ti.textContent='데인 이니스 관찰 일지';
+ for(const x of c.querySelectorAll('script:not([data-own])'))x.remove();
+ const eb=c.querySelector('#ed-bar'),eo=c.querySelector('#ed-open'),em=c.querySelector('#ed-msg');
+ if(eb)eb.setAttribute('hidden','');if(eo)eo.setAttribute('hidden','');if(em)em.textContent='';
+ return '<!DOCTYPE html>\n'+c.outerHTML;
+};
+
+const T=new Uint32Array(256);
+for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;T[n]=c>>>0}
+const crc=u=>{let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=T[(c^u[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0};
+const makeZip=files=>{
+ const enc=new TextEncoder(),d=new Date(),parts=[],cen=[];
+ const tm=(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),dy=((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate();
+ let off=0;
+ for(const f of files){
+  const nm=enc.encode(f.name),c=crc(f.data),sz=f.data.length;
+  const h=new DataView(new ArrayBuffer(30));
+  h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(8,0,true);
+  h.setUint16(10,tm,true);h.setUint16(12,dy,true);h.setUint32(14,c,true);h.setUint32(18,sz,true);h.setUint32(22,sz,true);
+  h.setUint16(26,nm.length,true);h.setUint16(28,0,true);
+  parts.push(new Uint8Array(h.buffer),nm,f.data);
+  const g=new DataView(new ArrayBuffer(46));
+  g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint16(8,0x0800,true);g.setUint16(10,0,true);
+  g.setUint16(12,tm,true);g.setUint16(14,dy,true);g.setUint32(16,c,true);g.setUint32(20,sz,true);g.setUint32(24,sz,true);
+  g.setUint16(28,nm.length,true);g.setUint32(42,off,true);
+  cen.push(new Uint8Array(g.buffer),nm);
+  off+=30+nm.length+sz;
+ }
+ const cs=cen.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));
+ e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+ return new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:'application/zip'});
+};
+
+const assetsOf=html=>{
+ const set=new Set(['banner.jpg']);
+ for(const m of html.matchAll(/(?:src|href|data-full)="(img\/[^"#?]+)"/g))set.add(m[1]);
+ for(const m of html.matchAll(/url\(\s*['"]?(img\/[^'")]+)['"]?\s*\)/g))set.add(m[1]);
+ return[...set];
+};
+
+const save=async(name,blob)=>{
+ if(isClaude()){
+  const dl=await window.claude.use('downloads');
+  if(!dl)throw{code:'unavailable'};
+  await dl.save({filename:name,data:blob});
+  return;
+ }
+ const u=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=u;a.download=name;a.setAttribute('data-edit-ui','');document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),5000);
+};
+const why=e=>{
+ const c=e&&e.code;
+ if(c==='declined')return '저장을 취소했어요.';
+ if(c==='rate_limited')return '저장 창이 이미 떠 있어요. 잠시 뒤 다시 눌러 주세요.';
+ if(c==='host_unavailable')return '이 앱에서는 파일을 저장할 수 없어요. 컴퓨터 브라우저에서 열어 주세요.';
+ return '파일을 저장하지 못했어요. 컴퓨터 브라우저에서 다시 해 보세요.';
+};
+const busy=b=>{for(const id of['ed-zip','ed-html','ed-done'])$(id).disabled=b};
+
+$('ed-zip').addEventListener('click',async()=>{
+ busy(true);say('ZIP을 만드는 중이에요…');
+ try{
+  const html=await buildHTML(),enc=new TextEncoder(),files=[{name:'index.html',data:enc.encode(html)}],miss=[];
+  for(const p of assetsOf(html)){
+   try{const r=await fetch(p);if(!r.ok)throw 0;files.push({name:p,data:new Uint8Array(await r.arrayBuffer())})}
+   catch(e){miss.push(p)}
+  }
+  await save('데인 관찰일지 업로드용.zip',makeZip(files));
+  dirty=false;
+  say(miss.length?'저장했어요. 다만 이 파일은 찾지 못해 빠졌어요: '+miss.join(', '):'저장했어요. 이 ZIP을 호스팅 사이트에 그대로 올리면 돼요.');
+ }catch(e){say(why(e))}
+ busy(false);
+});
+$('ed-html').addEventListener('click',async()=>{
+ busy(true);say('');
+ try{await save('index.html',new Blob([await buildHTML()],{type:'text/html'}));dirty=false;say('index.html을 저장했어요.')}
+ catch(e){say(why(e))}
+ busy(false);
+});
+$('ed-done').addEventListener('click',()=>{stop();if(dirty)say('')});
+openBtn.addEventListener('click',start);
+
+const foot=document.querySelector('.foot .e');
+if(foot)foot.addEventListener('dblclick',()=>{if(!editing){openBtn.hidden=false;start()}});
+const reveal=()=>{if(!editing&&(isClaude()||/[?&]edit\b/.test(location.search)))openBtn.hidden=false};
+reveal();setTimeout(reveal,1500);setTimeout(reveal,5000);
+}
+</script>
+</body>
+</html>
